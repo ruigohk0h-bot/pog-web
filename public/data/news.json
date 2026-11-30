@@ -2,6 +2,24 @@
   {
     "horse": "ライデン",
     "player": "P03",
+    "title": "ハニーライデン掲示板投稿者ランキング - netkeiba",
+    "desc": "ハニーライデン掲示板投稿者ランキング&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/11/30",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzT1NaV05BQ0h6MnNkb1hUMC1TREI4RzVjM2hiZVpJeWJtTXR5RVlKQm1PMFM5ZjhNVEFhOVN3VlNzMmlPV0RCaURja2RGdzAyZXBNdVpyd2JPeEVtWTdDVUhPSTBrR3Q1LUpsblhBcFd3amwxd3U5T0Z6b2FWdw?oc=5"
+  },
+  {
+    "horse": "タイセイシュペール",
+    "player": "P01",
+    "title": "タイセイシュペール｜お気に入り馬登録者一覧｜競走馬データ - netkeiba",
+    "desc": "タイセイシュペール｜お気に入り馬登録者一覧｜競走馬データ&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/11/30",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ09xTlhFNElBZ1J1MmZMLVl2cHlPM19Udnh4azJCOHlMeHRTaVdmRmR2QWQ0VXktTDN4YzVOa2p3ZFVGTVVsV3p4eXloSVNZOVJzazgwYkZ0a1lzUEJyLW1Wd1N0T2lmdS11TklCSW5ELW1vVlNZNG9ZS2ltV2VDbXF2QjVJWlRF?oc=5"
+  },
+  {
+    "horse": "ライデン",
+    "player": "P03",
     "title": "ニチドウライデンの個別ラップ - netkeiba",
     "desc": "ニチドウライデンの個別ラップ&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
@@ -151,15 +169,6 @@
     "source": "netkeiba",
     "date": "2026/11/25",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEgtVThyUy1VT3ljVnh2ZnhTMGVIUi12N0RoYkpEWnZCTlp0M3VlYmxacXNKZHpTSDZhUFE0TUluWTZIdkl0WmE4UTNTWkU5VzBYSGJ1WXY2QktkMmt1enJKZDBpUDFoUVUxVXdLYzZrcUlKT2J3UkVrWUxNUmFKQnFHYXdJUHd4QTlINXRLcEFvR1Z4NXQ0ak5KMC1uWl8zQW9NXzNTSkpodG8?oc=5"
-  },
-  {
-    "horse": "ダノンチャンピオン",
-    "player": "P02",
-    "title": "ダノンチャンピオン掲示板 通報フォーム ｜競走馬データ - netkeiba",
-    "desc": "ダノンチャンピオン掲示板 通報フォーム ｜競走馬データ&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/11/25",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oVWVKNnFnRk54bE9UZmRmRVRZOGk3U0ttUkFZT0RERC1yZXl2SkdMZ0Flc1lJdmNaTE9HcXBETU9Oc3NjNXBfbko4ck8yejdraWJ3N2paZ3Q5UnUyN0hpZWpyZndzenc4TkJZ?oc=5"
   },
   {
     "horse": "ウィンターブリーズ",
@@ -540,15 +549,6 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUszdm9MdDc3OUFUT2IzRXZ4eVRoN3RQWE1PdFNBUDZJek5HWUVyZlZPN1JvdHh6aTd1RHFQZkhRVlU3bkRhdVNZWkluUi05S1V3ZGltSDNoS3BsUEhDakFmQkd0cmtVMkhwN2N3UHRFVGhmb3dUSkZUZXFhcWMtUW5QWTByMzZLNmFTckxNMA?oc=5"
   },
   {
-    "horse": "ダノンチャンピオン",
-    "player": "P02",
-    "title": "ダノンチャンピオン プロフィール｜競走馬データ - 東スポ競馬",
-    "desc": "ダノンチャンピオン プロフィール｜競走馬データ&nbsp;&nbsp;東スポ競馬",
-    "source": "東スポ競馬",
-    "date": "2026/11/05",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEOVdsZlVwUUxMN2FFTXQ2ZUc2X2ZYdml4bEtsSG9GYWlPYW5UanEtNDA5SDFCcnBKRVZDclI5ekhiTGpHVkk1aWthMzh1RW5WWkplWlktdnRBWjQ?oc=5"
-  },
-  {
     "horse": "ヴェルバーニア",
     "player": "P01",
     "title": "ヴェルバーニアの個別ラップ - netkeiba",
@@ -610,6 +610,15 @@
     "source": "netkeiba",
     "date": "2026/11/01",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VY1dDWGFoNnVlSWEtaWxQUFNJOXpkSHVuU2sxc1ZSQnNPX2ZUS0lnR3VvYVdmZGQtM2YyWXVnbTlTM2tLaVA5bEZJQ1VrcXM1d01fd1NPUFEzNnZod2Y4NTQ4REpCQXFrQUFHendaOHLSAXZBVV95cUxNbUdYNVIxbjJIcjBYaUEzYkNaNThaR0czUzQ0NjYwa1VJUml3SF9qcTBoLW1BcU53a0RKRVd0dnpQTkVrWmZZWnFVNjd0Qk8yZW9OQWkzTWlYR1ZpUTNhZi1ZVVVoV1A5Z2F5OG52S0FTSk9mTjFn?oc=5"
+  },
+  {
+    "horse": "オールベット",
+    "player": "P03",
+    "title": "【1日の注目・京都6R】ダート2冠馬フィンガーの弟オールベットがデビュー　先週には17分の1を引いてしまい除外も | 競馬ニュース - netkeiba - netkeiba",
+    "desc": "【1日の注目・京都6R】ダート2冠馬フィンガーの弟オールベットがデビュー　先週には17分の1を引いてしまい除外も | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/11/01",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MjN1azh2ZDhPSVRZU1FWRWt4U1p2bmd0cTZCVExQdVF2QmdrNGdCWnQ3bFpOa0NFZ0dkOGx0N1F0WFE2R2xwTlZjTEJtUENOZ0ppZlFPYm41cFdqdk5DS0k1LWVrRFR6ZEN0ZC1mUE_SAXZBVV95cUxNbXUyMjIzbF8tS0lJSUFWM0VIc21HSHdQSzBCT256dU1hbl9sTUJ5V0pBemVvUjZOeTkxQVVPTy1vMllVZTd5cGZxWGRZN2Excmh2ZlZHSTVuY0tMTTRJekZFZS1ETV94WkxrWXE4SHMybkkxandn?oc=5"
   },
   {
     "horse": "アトミックリーチ",
@@ -704,15 +713,6 @@
   {
     "horse": "アトミックリーチ",
     "player": "P02",
-    "title": "セレクト2.8億円のコントレイル産駒 アトミックリーチがルメール騎手で初勝利狙う（netkeiba） - Yahoo!ニュース",
-    "desc": "セレクト2.8億円のコントレイル産駒 アトミックリーチがルメール騎手で初勝利狙う（netkeiba）&nbsp;&nbsp;Yahoo!ニュース",
-    "source": "Yahoo!ニュース",
-    "date": "2026/10/30",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42c2NnUEtZbDhhWXRDUjBvcFZvRkMySkVhMTE2aENsR1doREQ0R1JPNkMxYjBYUjRPRG8ySzljcHhtMm11S1RieDg4ZFlxZjFJanJwNV9kX0RmWS1uVVctZHlQcFBzSHNBZXdhUW84OXQzMm1DYjFKX3p3VlBXaDg?oc=5"
-  },
-  {
-    "horse": "アトミックリーチ",
-    "player": "P02",
     "title": "セレクト2.8億円のコントレイル産駒 アトミックリーチがルメール騎手で初勝利狙う | 競馬ニュース - netkeiba - netkeiba",
     "desc": "セレクト2.8億円のコントレイル産駒 アトミックリーチがルメール騎手で初勝利狙う | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
@@ -803,20 +803,20 @@
   {
     "horse": "ヘイヴァイタヒチ",
     "player": "P04",
-    "title": "【東京4R・新馬戦】2番人気ヘイヴァイタヒチが3馬身半差化快勝 加藤征師は「内容は凄く良かったです」 - スポニチ競馬Web",
-    "desc": "【東京4R・新馬戦】2番人気ヘイヴァイタヒチが3馬身半差化快勝 加藤征師は「内容は凄く良かったです」&nbsp;&nbsp;スポニチ競馬Web",
-    "source": "スポニチ競馬Web",
-    "date": "2026/10/24",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1neVBBamk0MmZLRmFBbVIxUWhKSFc4d3VzSTdvS1VZakl2MmJOUnpNRloxWGpZSi1qTml5TEc4NDdObFBJa05TUkZuaC1nZXBYYnJKUnFpaFQ0dEM1NWdvaXRJSFJnZVVlOVE?oc=5"
-  },
-  {
-    "horse": "ヘイヴァイタヒチ",
-    "player": "P04",
     "title": "【2歳新馬・東京4R】ヘイヴァイタヒチが危なげなく3馬身半差で快勝！ 西村騎手「きょうはいろいろ経験ができて、よかったです」 - サンスポ",
     "desc": "【2歳新馬・東京4R】ヘイヴァイタヒチが危なげなく3馬身半差で快勝！ 西村騎手「きょうはいろいろ経験ができて、よかったです」&nbsp;&nbsp;サンスポ",
     "source": "サンスポ",
     "date": "2026/10/24",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTFVT09FTzJyQ2dCeWM5REFTMlFsUVBZMDlXMTU2QXQydFREdHktZnJlMDYwT2c1bnk0UTBKS0NoSU5MTTdSaDktQ0VkMEhCQUdwSk9UdVQ2TzRtWVNqYWM3b0w2YkpROWUwWG9kUS1Uekp6MEpsa3kxcEVYc1pFZUNvS002cU0?oc=5"
+  },
+  {
+    "horse": "ヘイヴァイタヒチ",
+    "player": "P04",
+    "title": "【東京4R・新馬戦】2番人気ヘイヴァイタヒチが3馬身半差化快勝 加藤征師は「内容は凄く良かったです」 - スポニチ競馬Web",
+    "desc": "【東京4R・新馬戦】2番人気ヘイヴァイタヒチが3馬身半差化快勝 加藤征師は「内容は凄く良かったです」&nbsp;&nbsp;スポニチ競馬Web",
+    "source": "スポニチ競馬Web",
+    "date": "2026/10/24",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1neVBBamk0MmZLRmFBbVIxUWhKSFc4d3VzSTdvS1VZakl2MmJOUnpNRloxWGpZSi1qTml5TEc4NDdObFBJa05TUkZuaC1nZXBYYnJKUnFpaFQ0dEM1NWdvaXRJSFJnZVVlOVE?oc=5"
   },
   {
     "horse": "ヘイヴァイタヒチ",
@@ -891,15 +891,6 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ELV9RdHlOTW1kQUJRNDE0NFVsbnBUMldYaFNDWHB4NUVlVWg1U1hDbHoyQVJ5a2NxYzhCS0EzTDhBUmJ6NnZxdWhDdUVUTE1jaTlsSmhZU20xR3ZFQVVWaWhEZEVGblRidzQtMjlySVDSAXZBVV95cUxPNkw4LThVOWtNZC1OcVBtVFY4S0NjOFd5RzhmMWxneUxIQlBTanluanc5SXBPS1g3NWFldld5WVhFUnN4ZDZ0M1hKZHQwSmU4QkQ4YUFIdXNHWHMxVHlvb1BhN3luLURjdU9iLXZJSDhNbFh2TkpR?oc=5"
   },
   {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【京都５Ｒ・２歳新馬】ヤングリッチ 牡・矢作芳人厩舎｜2027クラシックへの道 - 日刊ゲンダイ競馬",
-    "desc": "【京都５Ｒ・２歳新馬】ヤングリッチ 牡・矢作芳人厩舎｜2027クラシックへの道&nbsp;&nbsp;日刊ゲンダイ競馬",
-    "source": "日刊ゲンダイ競馬",
-    "date": "2026/10/23",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNnhrNmVfdl80eUtJNnhZTUlPOFZIdnY2WFJSemF6bF9Sb3RucmRwa29SNGUxTXNaMGhXaWZkNGZ0bjF4c2pqcm9EaDV3X01wZUlQTlI3U3N6WWc?oc=5"
-  },
-  {
     "horse": "アトミックリーチ",
     "player": "P02",
     "title": "【POG】オープン馬に互角以上の動き！ 高額馬アトミックリーチ/馬三郎のつぶやき - netkeiba",
@@ -933,16 +924,7 @@
     "desc": "フォーエバーヤングの半弟ヤングリッチは３着　坂井騎手「次につながる内容」／新馬戦&nbsp;&nbsp;日刊スポーツ",
     "source": "日刊スポーツ",
     "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SeVdYNXp3akZDX18yUWtJaFdLU0RFdlUxTXlqZVdheHJ2VUtxeWo2VXdqd1VDaElqSS1yZkZDMlJhRmhzVTRsanhWUlp6NmdyUENqOXRvZVdXSlAyRWYyeWp5YUhPNEpzUEg3NkdXT1ZTcjJCVTJyaDFNM3UtZ9IBdEFVX3lxTE9FcmhZWVY5S21sY2xKU0RsSHJNUVUwZTdtSFhVaUxIb1pfbmVSdExlTDFkMlRKbWRmRGs2N09vUGdXRTdRZ3h0ekZjMjVZaElCT0JfMklTTUFNLUExMzdHZXZtUkZPUDZyRjhTWEo4Q1YyaE5j?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【2歳新馬・京都5R】フォーエバーヤングの半弟ヤングリッチは3着 坂井瑠星騎手「次につながる内容だったと思います」 - サンスポ",
-    "desc": "【2歳新馬・京都5R】フォーエバーヤングの半弟ヤングリッチは3着 坂井瑠星騎手「次につながる内容だったと思います」&nbsp;&nbsp;サンスポ",
-    "source": "サンスポ",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXMwSVZBSy1tQkJFWlU4S3phdFVLakI5SHhwNFAyQ3Z6WFo2dV96dUx5RlFVNE1FR0FEUUZKQnJkSWVydzg5ZGxfaW40NmduSUd4aXAwMUZ0bkJZYWV3cXktZW94UTZxYWVCeXI3c3dmZ2xfblVORE5wemF2QkFBdm8xSFJFaU0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSTFRMXJSYzZnZGxUNm1ZVExkXzM3cHA1MFdxYXBKS010LWlnT1FxODhpT2piZ0VTd3JubWhCb3JPSkNJeVAzVnZfMkVVYVBiWHFOdXAyS0FlZ0Ewb3NGMU9hYm45eVRXeV9CetIBdEFVX3lxTE9FcmhZWVY5S21sY2xKU0RsSHJNUVUwZTdtSFhVaUxIb1pfbmVSdExlTDFkMlRKbWRmRGs2N09vUGdXRTdRZ3h0ekZjMjVZaElCT0JfMklTTUFNLUExMzdHZXZtUkZPUDZyRjhTWEo4Q1YyaE5j?oc=5"
   },
   {
     "horse": "ヤングリッチ",
@@ -956,24 +938,6 @@
   {
     "horse": "ヤングリッチ",
     "player": "P02",
-    "title": "【2歳新馬・京都5R】フォーエバーヤングの半弟ヤングリッチは3着 坂井瑠星騎手「次につながる内容だったと思います」（写真・画像 1/1） - サンスポ",
-    "desc": "【2歳新馬・京都5R】フォーエバーヤングの半弟ヤングリッチは3着 坂井瑠星騎手「次につながる内容だったと思います」（写真・画像 1/1）&nbsp;&nbsp;サンスポ",
-    "source": "サンスポ",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWEzWElSaHBXVmJ3NkY1cHhCQ3hWckxEOWgtMW9JNnhycEV0MXYweUtzdnRMYUk3ck5HU1pEdDJPd1UzRDhfenpnZE5rblc4QjNkdkk5cTFtM3FZTlJNRzVvX2tmQU5raGtweG95YzBibVhEY01TVW9GOVI4ZWNBMUplbHlVcUxyaktPRWZXemxER3JsTllkMmJvVjRpcjNTd3FIVFR3Sjh3ZDF5SHExWm1tMA?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "フォーエバーヤングの半弟ヤングリッチは３着 坂井騎手「次につながる内容」／新馬戦 - ２歳馬特集 | 競馬写真ニュース - 日刊スポーツ",
-    "desc": "フォーエバーヤングの半弟ヤングリッチは３着 坂井騎手「次につながる内容」／新馬戦 - ２歳馬特集 | 競馬写真ニュース&nbsp;&nbsp;日刊スポーツ",
-    "source": "日刊スポーツ",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmNZM2JQZGxFZ1dJaThTa01GazlobFJZNVJWN2VGT29Qc0w5aWxHdWZLaUtQMFI3U3dXblpRVUFKeHJDYklGNndDaE1YaHRubGZEaUdobWlFMVI0SlU0TnlURnljWmxLdWRmOFNESHVnLVBjRExwcWpJTk1mOHYzeXlrZGk0NzQ5Nm13?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
     "title": "【新馬/京都5R】フォーエバーヤング半弟ヤングリッチはデビュー戦3着…1番人気ビンドゥングが初陣V（競馬のおはなし） - Yahoo!ニュース",
     "desc": "【新馬/京都5R】フォーエバーヤング半弟ヤングリッチはデビュー戦3着…1番人気ビンドゥングが初陣V（競馬のおはなし）&nbsp;&nbsp;Yahoo!ニュース",
     "source": "Yahoo!ニュース",
@@ -983,47 +947,11 @@
   {
     "horse": "ヤングリッチ",
     "player": "P02",
-    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ - netkeiba",
-    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ&nbsp;&nbsp;netkeiba",
+    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba - netkeiba",
+    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
     "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sbHRnVmxHR3Y2dXFYaFZWRWs3ODhha2MwRGw0LVZkVzBYMnd0c29VZDV3b3M1UzVmOGh1NUtYdVJDcVN1WUI0TFQ3WTNRcUo4a3JjZWFBUlJxWHd6aXEw?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ - ライブドアニュース",
-    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ&nbsp;&nbsp;ライブドアニュース",
-    "source": "ライブドアニュース",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JOW9welRYbHRIQnZ2TjFidVFyWS1DelV2SVYyMTdVRUF5dnVoeFA3MWNPbmh3cHRrdmtwTkRYYzJqN3pobWQ3aDFtS19zWTBEYjRPQmhxZGk5Yml5a3Vn?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【新馬/京都5R】フォーエバーヤング半弟ヤングリッチはデビュー戦3着…1番人気ビンドゥングが初陣V - ライブドアニュース",
-    "desc": "【新馬/京都5R】フォーエバーヤング半弟ヤングリッチはデビュー戦3着…1番人気ビンドゥングが初陣V&nbsp;&nbsp;ライブドアニュース",
-    "source": "ライブドアニュース",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wcWdadEY3ZTBHZjMtWTN5NlFLc3h4ZmszYjBGbWVwVFo2dlA3eF9YSGtxZ3VJNHNDdEhWRERUNTJfT0dsLTRYZk85Z2FXN2V6MUs0a1NIMUhiNzdBX0Y0?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ (2026年10月18日掲載) - ライブドアニュース",
-    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ (2026年10月18日掲載)&nbsp;&nbsp;ライブドアニュース",
-    "source": "ライブドアニュース",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HOXBoakJwYlVmU211S1RZeXREVTItMVQxRmt4RzZKaEs3NWU5bzZsTXJ4MWg1UVhxLXRZZkVOT3VHRExUNVFNeW1kaTEya00wZk4tZFU1ZWdWUm11YXc?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【今週の2歳新馬5選】フォーエバーヤングの半弟・ヤングリッチがデビュー！ 仕上がりは万全？ （1ページ目） - 競馬チャンネル",
-    "desc": "【今週の2歳新馬5選】フォーエバーヤングの半弟・ヤングリッチがデビュー！ 仕上がりは万全？ （1ページ目）&nbsp;&nbsp;競馬チャンネル",
-    "source": "競馬チャンネル",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lU2xNWkRYTmo2TmFRSV9sbmNVWVhmRWJteUdFcjlPczRObnhHUDJvUmk5TTJjOEJSYS1UMHFKZnpRYkZvTy12dWhJQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HUm5Ic0JpMWhQbVFjSU1xc0Q5LUN1LU1nWHY2ZVRwS1FFRlNTY2kwem5YbkdhcUZ3WVdJX1o1UG9hT3VnTGFwWU5jMVpRTTF5cVBLdjJIdEJyemMzb2VFRmJGaXFmbTQ5TUtOcEY4ZkrSAXZBVV95cUxQRGJMTlRDVHhJdURzeXpsOUhZdGh4VmdybmtZdFlxOU9mZGpRMUtqUlhYczdOQUEzeDN2ZEticlM4S0RjN210Rlo4djlLM2E0U3JHU3EzU0RsU1BLS05WVHdncF83VFJmOW5iU0RRaDEza1ZtMVlB?oc=5"
   },
   {
     "horse": "ヤングリッチ",
@@ -1042,24 +970,6 @@
     "source": "netkeiba",
     "date": "2026/10/18",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LcHBxS1lVT2M2N0ppby0xQUFON1hBVFBkalpGTGs4VEREUDQwbXA5ZFpjSXR6czVpZGlkQ3ZSczhDemhKMDdIdUV6bmNFemNKOUhsMjV2cEwxZ2s5eE5ROVlSOWpPU0FJYmZzWHpTOA?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【今週の注目新馬】フォーエバーヤングの半弟ヤングリッチが日曜京都の芝で初陣へ「扱いやすい馬」坂井瑠星が騎乗予定 - 東スポ競馬",
-    "desc": "【今週の注目新馬】フォーエバーヤングの半弟ヤングリッチが日曜京都の芝で初陣へ「扱いやすい馬」坂井瑠星が騎乗予定&nbsp;&nbsp;東スポ競馬",
-    "source": "東スポ競馬",
-    "date": "2026/10/17",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yUzRJMThDcTIzMGR2bFZhU250WUhjR3NsNUprc1lScFdEUnBLWVVyV29lS0hVYlhmdkNBaWFtRDd1ZG5WdGVScTdtcXNIdlNlTjFXeA?oc=5"
-  },
-  {
-    "horse": "ダノンチャンピオン",
-    "player": "P02",
-    "title": "◎ダノンチャンピオン｜ナイショの勝負馬券 - 日刊ゲンダイ競馬",
-    "desc": "◎ダノンチャンピオン｜ナイショの勝負馬券&nbsp;&nbsp;日刊ゲンダイ競馬",
-    "source": "日刊ゲンダイ競馬",
-    "date": "2026/10/17",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tbnJpbXc2WkF1Tk5sdHRScGN2d1MzcVB2Y3FnVlR4dUpyVUN0bWlyekp5ZEZDdk0xVlN5QW9wX3cxZEtpb3NzMmlCVWZWZzQ2N3hSUWNWUmNiTms?oc=5"
   },
   {
     "horse": "エピドゥブレ",
@@ -1087,24 +997,6 @@
     "source": "netkeiba",
     "date": "2026/10/16",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0aF81bUZXc3R4SDR2RXRidFE5MHZEMmJhY3piMWtoTi16TUdCZkZsdnFfOVNKaGVXbUxfMlczMFJFQm0yYmtESEtvUjVVV2lPNnF1SHVBb01KUjhTYnVJWUJ3TnlnbXFzdzBkendJSQ?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【今週の注目新馬】フォーエバーヤングの弟ヤングリッチが出陣 木庭助手「折り合いの問題もなく、乗りやすい」／日曜京都5R - サンスポ",
-    "desc": "【今週の注目新馬】フォーエバーヤングの弟ヤングリッチが出陣 木庭助手「折り合いの問題もなく、乗りやすい」／日曜京都5R&nbsp;&nbsp;サンスポ",
-    "source": "サンスポ",
-    "date": "2026/10/16",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFo0dmRCNnpaVF9RZGo1Zm1QTEV4NDl0UGlIUHcwVVVCajdtSTVyd1QyZ3RySVVtek9hbm1EY0dVaGhMRjJFVW1Sb25sbG91WmhuY1ptVFhnV2lfTkJrbDRpLWRxbWRzUjR2Q09nNzJUTEQxZW9vTnpmTFdoOVRUZ1FrYTdjZUk?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "【今週の注目レース】フォーエバーヤングの半弟、ヤングリッチが日曜京都2000m芝でデビュー - スポーツナビ",
-    "desc": "【今週の注目レース】フォーエバーヤングの半弟、ヤングリッチが日曜京都2000m芝でデビュー&nbsp;&nbsp;スポーツナビ",
-    "source": "スポーツナビ",
-    "date": "2026/10/16",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16QUxlVkl6dlVPN2p4TjJISFlUa3JFc3M1TE1GeHBiZ1JWczNwVmNsSWZxSTBXMzRFVEZnenAwZ0FqZkhJRy1UcXlpNVh5bDctZnJpUzhfblFtQUdyRFZtZWdhMEhkQXBwV1cxUnZpZ1JOU3M?oc=5"
   },
   {
     "horse": "ヤングリッチ",
@@ -1766,6 +1658,15 @@
   {
     "horse": "ウィンターブリーズ",
     "player": "P07",
+    "title": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」 ウィンターブリーズがダート初戦で圧勝 - netkeiba オーナーズ",
+    "desc": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」 ウィンターブリーズがダート初戦で圧勝&nbsp;&nbsp;netkeiba オーナーズ",
+    "source": "netkeiba オーナーズ",
+    "date": "2026/09/20",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWhyaTZhWHhaVmMwTV9Sb0o5YU01VGdQdFdJTXpzQTJMeDdtVWRGLXR4UlB6eXRVN285dXZKM1UxUmxpZ1hxTFhnZTlVazJkdm1zODVpaF9RZDdZbXFSMFVLUDFEbGs?oc=5"
+  },
+  {
+    "horse": "ウィンターブリーズ",
+    "player": "P07",
     "title": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」　ウィンターブリーズがダート初戦で圧勝 | 競馬ニュース - netkeiba - netkeiba",
     "desc": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」　ウィンターブリーズがダート初戦で圧勝 | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
@@ -1798,15 +1699,6 @@
     "source": "netkeiba",
     "date": "2026/09/20",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UVHMtYzVGS0NkVFg4NUJYUWVWUUhFYmt1ZDU0b0puam8wTVMwcmZKelJ2OFA2V3hCbjE1a0tQTUpvMTNBUzVSUFViMzA2SjhCSWh2SDQ0OWlkTVhnTXdxbEZnNHQxVG9BcUM2dzBHLS3SAXZBVV95cUxQZWVHYzNoZEx1cGgyTjNURG5wRkRpSkFYTmwyaW9iaTRJNXFvcXNPUkdKUDRJYklUREpqMENQRGlWZUpQTjZtdUVPc1pBaTFoRkt4M1QtWUt0RkZ4MFlyc2NwZ3JrMTQ0enNSU002N2xmSkV3TjN3?oc=5"
-  },
-  {
-    "horse": "ウィンターブリーズ",
-    "player": "P07",
-    "title": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」 ウィンターブリーズがダート初戦で圧勝 - netkeiba",
-    "desc": "2歳未勝利のスーパーレコードにルメール騎手も思わず興奮「すごい」 ウィンターブリーズがダート初戦で圧勝&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/09/20",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KYVowRldWLW1CQ1hZSmNWZVRpMEd0QncyRjVoM19qazBpZnRMQ1ZpOHA5eEtZNWZJWndpTm1hS1lEZDU1SFJWTmRERTgycDVPRmw0Rk03Ymt6RG1tclU0?oc=5"
   },
   {
     "horse": "ウィンターブリーズ",
@@ -2158,6 +2050,15 @@
     "source": "netkeiba",
     "date": "2026/09/05",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByRWhsXzBteVhtcjhYNFY4YU1zVUxLQ3dTM0kyb1FROEJKa2pCekFfdXh5c2tXNnFFTER3UHZZdVJhWFhOaUE1WEVoVUF1UExqM1JMT3J6S1RaUjViX1Vv?oc=5"
+  },
+  {
+    "horse": "ヴェトロテンペスタ",
+    "player": "P06",
+    "title": "【新馬/中山5R】ルメールがJRA年間100勝！コントレイル産駒ヴェトロテンペスタが3馬身差V - 千葉テレビ放送",
+    "desc": "【新馬/中山5R】ルメールがJRA年間100勝！コントレイル産駒ヴェトロテンペスタが3馬身差V&nbsp;&nbsp;千葉テレビ放送",
+    "source": "千葉テレビ放送",
+    "date": "2026/09/05",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QcHd5b2JadmZBZXZLMkgzd3d0WjlsazN5NkJNbUVPcEhvVmFMX3FtVTl6dkdSRm9XeEY5cTM3QllUc1BFejUteG9RY2UxN3NhWHBSc0NmRTNBazJEUVln?oc=5"
   },
   {
     "horse": "ヴェトロテンペスタ",
