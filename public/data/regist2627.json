@@ -35,7 +35,7 @@
       },
       {
         "name": "ベルウッドワタル",
-        "active": false,
+        "active": true,
         "sire": "ルヴァンスレーヴ",
         "dam": "サンドクイーン"
       },
@@ -71,7 +71,7 @@
       },
       {
         "name": "レガシーマインド",
-        "active": true,
+        "active": false,
         "sire": "マインドユアビスケッツ",
         "dam": "アンデスクイーン"
       },
@@ -125,7 +125,7 @@
       },
       {
         "name": "エピドゥブレ",
-        "active": false,
+        "active": true,
         "sire": "ゴールドドリーム",
         "dam": "クインアマランサス"
       },
@@ -161,7 +161,7 @@
       },
       {
         "name": "タイセイシュペール",
-        "active": false,
+        "active": true,
         "sire": "ルヴァンスレーヴ",
         "dam": "オーサムウインド"
       },
@@ -209,7 +209,7 @@
       },
       {
         "name": "ギルデッドグロス",
-        "active": true,
+        "active": false,
         "sire": "クリソベリル",
         "dam": "ギルデッドミラー"
       },
@@ -437,7 +437,7 @@
       },
       {
         "name": "クリムゾンペタル",
-        "active": false,
+        "active": true,
         "sire": "オルフェーヴル",
         "dam": "フェータルローズ"
       },
