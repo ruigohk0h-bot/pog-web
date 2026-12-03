@@ -41,7 +41,7 @@
       },
       {
         "name": "サンクサンス",
-        "active": true,
+        "active": false,
         "sire": "American",
         "dam": "エリーズスマイル"
       },
@@ -119,7 +119,7 @@
       },
       {
         "name": "コナパームス",
-        "active": true,
+        "active": false,
         "sire": "アドマイヤマーズ",
         "dam": "コナブリュワーズ"
       },
@@ -443,7 +443,7 @@
       },
       {
         "name": "ホーフアイゼン",
-        "active": true,
+        "active": false,
         "sire": "American",
         "dam": "Chain of Love"
       }
@@ -473,7 +473,7 @@
       },
       {
         "name": "ハイウェイワン",
-        "active": true,
+        "active": false,
         "sire": "カリフォルニアクローム",
         "dam": "シルバーポジー"
       },
@@ -503,7 +503,7 @@
       },
       {
         "name": "ディーヴァレギオン",
-        "active": true,
+        "active": false,
         "sire": "ナダル",
         "dam": "シャドウディーヴァ"
       },
@@ -575,7 +575,7 @@
       },
       {
         "name": "ボードゥロレーヌ",
-        "active": false,
+        "active": true,
         "sire": "クリソベリル",
         "dam": "サイモンミラベル"
       },
