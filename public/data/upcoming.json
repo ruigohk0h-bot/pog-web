@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "日時": "12/06",
+    "競走": "中山06R",
+    "col2": "",
+    "レース名": "新馬",
+    "距離": "ダ1200",
+    "馬名": "ソメデイストワール",
+    "騎手": "遠藤汰月",
+    "順位": "",
+    "賞金": "",
+    "所有者": "ミリオン厩舎",
+    "_links": [
+      "http://race.netkeiba.com/?pid=race&id=c202606050206&mode=shutuba",
+      "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024106045",
+      "userumalist.do?group_num=0601093409&user_num=407309"
+    ]
+  }
+]
