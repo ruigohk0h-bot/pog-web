@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/06 02:39",
+  "updated": "2026/12/06 14:42",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
@@ -61,8 +61,8 @@
       "距離": "ダ1200",
       "馬名": "ソメデイストワール",
       "騎手": "遠藤汰月",
-      "順位": "",
-      "賞金": "",
+      "順位": "4",
+      "賞金": "120",
       "所有者": "ミリオン厩舎",
       "_links": [
         "http://race.netkeiba.com/?pid=race&id=c202606050206&mode=shutuba",

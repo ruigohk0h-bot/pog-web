@@ -1,5 +1,21 @@
 [
   {
+    "date": "12/06",
+    "venue": "中山",
+    "race": "新馬",
+    "course": "ダ1200",
+    "surface": "dirt",
+    "dist": 1200,
+    "horse": "ソメデイストワール",
+    "player": "P04",
+    "order": 4,
+    "grade": null,
+    "local": false,
+    "rawPt": 120,
+    "turfPt": 0,
+    "_ts": "12/06"
+  },
+  {
     "date": "12/05",
     "venue": "阪神",
     "race": "未勝利",
