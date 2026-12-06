@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/06 14:42",
+  "updated": "2026/12/06 23:45",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
@@ -71,5 +71,34 @@
       ]
     }
   ],
-  "special_regist": []
+  "special_regist": [
+    {
+      "日時": "12/12",
+      "競走": "中山09R",
+      "col2": "特別",
+      "レース名": "黒松賞",
+      "距離": "芝1200",
+      "馬名": "タクティシアン",
+      "所有者": "成田厩舎",
+      "_links": [
+        "http://umachu.com/r/26/06/060503_09.html/",
+        "umaracelist.do?group_num=0601093409&user_num=407305&kettonum=2024106657",
+        "userumalist.do?group_num=0601093409&user_num=407305"
+      ]
+    },
+    {
+      "日時": "12/12",
+      "競走": "阪神09R",
+      "col2": "特別",
+      "レース名": "エリカ賞",
+      "距離": "芝2000",
+      "馬名": "デミアン",
+      "所有者": "川村厩舎",
+      "_links": [
+        "http://umachu.com/r/26/09/090503_09.html/",
+        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024108228",
+        "userumalist.do?group_num=0601093409&user_num=407303"
+      ]
+    }
+  ]
 }
