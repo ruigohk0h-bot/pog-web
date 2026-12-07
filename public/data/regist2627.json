@@ -65,7 +65,7 @@
       },
       {
         "name": "ホウオウハピネス",
-        "active": false,
+        "active": true,
         "sire": "Gun",
         "dam": "Stellar Wind"
       },
@@ -311,7 +311,7 @@
       },
       {
         "name": "スターシーカー",
-        "active": false,
+        "active": true,
         "sire": "Life",
         "dam": "アストロロジカル"
       },
@@ -420,7 +420,7 @@
       {
         "name": null,
         "active": false,
-        "sire": "母ショウサンウルル",
+        "sire": "エスポワールシチー",
         "dam": "ショウサンウルル"
       },
       {
@@ -557,7 +557,7 @@
     "horses": [
       {
         "name": "クロダテ",
-        "active": true,
+        "active": false,
         "sire": "キタサンブラック",
         "dam": "ファッショニスタ"
       },
