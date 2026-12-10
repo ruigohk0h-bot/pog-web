@@ -47,7 +47,7 @@
       },
       {
         "name": "ソメデイストワール",
-        "active": true,
+        "active": false,
         "sire": "マインドユアビスケッツ",
         "dam": "ミラクルレジェンド"
       },
@@ -149,7 +149,7 @@
       },
       {
         "name": "コックスコーム",
-        "active": false,
+        "active": true,
         "sire": "ナダル",
         "dam": "スーブレット"
       },
@@ -167,7 +167,7 @@
       },
       {
         "name": "ベリルアンヴォル",
-        "active": false,
+        "active": true,
         "sire": "クリソベリル",
         "dam": "プロミストリープ"
       },
@@ -299,7 +299,7 @@
       },
       {
         "name": "アンドレバローズ",
-        "active": true,
+        "active": false,
         "sire": "ルヴァンスレーヴ",
         "dam": "ジェラスキャット"
       },
@@ -389,7 +389,7 @@
       },
       {
         "name": "ヴェトロテンペスタ",
-        "active": true,
+        "active": false,
         "sire": "コントレイル",
         "dam": "シャンパンエニワン"
       },
@@ -623,7 +623,7 @@
       },
       {
         "name": "モナークミニスター",
-        "active": false,
+        "active": true,
         "sire": "シニスターミニスター",
         "dam": "スズカモナミ"
       }

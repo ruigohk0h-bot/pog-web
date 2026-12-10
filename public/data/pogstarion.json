@@ -1,7 +1,140 @@
 {
-  "updated": "2026/12/10 08:49",
+  "updated": "2026/12/10 21:48",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
-  "schedule_results": [],
+  "schedule_results": [
+    {
+      "日時": "12/12",
+      "競走": "中山04R",
+      "col2": "",
+      "レース名": "未勝利",
+      "距離": "芝2000",
+      "馬名": "セイルトゥグローリ",
+      "騎手": "大野拓弥",
+      "順位": "",
+      "賞金": "",
+      "所有者": "川村厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202606050304&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024107327",
+        "userumalist.do?group_num=0601093409&user_num=407303"
+      ]
+    },
+    {
+      "日時": "12/12",
+      "競走": "中山09R",
+      "col2": "特別",
+      "レース名": "黒松賞",
+      "距離": "芝1200",
+      "馬名": "タクティシアン",
+      "騎手": "マーカン",
+      "順位": "",
+      "賞金": "",
+      "所有者": "成田厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202606050309&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407305&kettonum=2024106657",
+        "userumalist.do?group_num=0601093409&user_num=407305"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中京04R",
+      "col2": "",
+      "レース名": "未勝利",
+      "距離": "芝2000",
+      "馬名": "ダノンブレイズ",
+      "騎手": "西塚洸二",
+      "順位": "",
+      "賞金": "",
+      "所有者": "成田厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202607040404&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407305&kettonum=2024100476",
+        "userumalist.do?group_num=0601093409&user_num=407305"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ウラノグラフィア",
+      "騎手": "マーカン",
+      "順位": "",
+      "賞金": "",
+      "所有者": "涼子厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202606050407&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106700",
+        "userumalist.do?group_num=0601093409&user_num=407306"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "デミアン",
+      "騎手": "菅原明良",
+      "順位": "",
+      "賞金": "",
+      "所有者": "川村厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024108228",
+        "userumalist.do?group_num=0601093409&user_num=407303"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ヘイヴァイタヒチ",
+      "騎手": "横山和生",
+      "順位": "",
+      "賞金": "",
+      "所有者": "ミリオン厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024105929",
+        "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ベルウッドワタル",
+      "騎手": "和田陽希",
+      "順位": "",
+      "賞金": "",
+      "所有者": "ミリオン厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024102516",
+        "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ホウオウシュウ",
+      "騎手": "プーシャ",
+      "順位": "",
+      "賞金": "",
+      "所有者": "涼子厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106410",
+        "userumalist.do?group_num=0601093409&user_num=407306"
+      ]
+    }
+  ],
   "special_regist": [
     {
       "日時": "12/12",
