@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/12 11:02",
+  "updated": "2026/12/12 22:36",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
@@ -10,8 +10,8 @@
       "距離": "芝2000",
       "馬名": "セイルトゥグローリ",
       "騎手": "大野拓弥",
-      "順位": "",
-      "賞金": "",
+      "順位": "13",
+      "賞金": "0",
       "所有者": "川村厩舎",
       "_links": [
         "http://race.netkeiba.com/?pid=race&id=c202606050304&mode=shutuba",
@@ -27,8 +27,8 @@
       "距離": "芝1200",
       "馬名": "タクティシアン",
       "騎手": "マーカン",
-      "順位": "",
-      "賞金": "",
+      "順位": "9",
+      "賞金": "0",
       "所有者": "成田厩舎",
       "_links": [
         "http://race.netkeiba.com/?pid=race&id=c202606050309&mode=shutuba",
