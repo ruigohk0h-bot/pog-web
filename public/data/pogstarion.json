@@ -1,89 +1,167 @@
 {
-  "updated": "2026/12/05 22:25",
+  "updated": "2026/12/13 18:17",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
-      "日時": "12/05",
-      "競走": "阪神03R",
+      "日時": "12/12",
+      "競走": "中山04R",
       "col2": "",
       "レース名": "未勝利",
-      "距離": "ダ1800",
-      "馬名": "オメガマサヤ",
-      "騎手": "岩田望来",
-      "順位": "4",
-      "賞金": "89",
-      "所有者": "田崎厩舎",
-      "_links": [
-        "http://race.netkeiba.com/?pid=race&id=c202609050103&mode=shutuba",
-        "umaracelist.do?group_num=0601093409&user_num=407307&kettonum=2024105905",
-        "userumalist.do?group_num=0601093409&user_num=407307"
-      ]
-    },
-    {
-      "日時": "12/05",
-      "競走": "中山06R",
-      "col2": "",
-      "レース名": "新馬",
-      "距離": "ダ1800",
-      "馬名": "ツリートッパー",
-      "騎手": "戸崎圭太",
-      "順位": "4",
-      "賞金": "120",
+      "距離": "芝2000",
+      "馬名": "セイルトゥグローリ",
+      "騎手": "大野拓弥",
+      "順位": "13",
+      "賞金": "0",
       "所有者": "川村厩舎",
       "_links": [
-        "http://race.netkeiba.com/?pid=race&id=c202606050106&mode=shutuba",
-        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024106916",
+        "http://race.netkeiba.com/?pid=race&id=c202606050304&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024107327",
         "userumalist.do?group_num=0601093409&user_num=407303"
       ]
     },
     {
-      "日時": "12/05",
+      "日時": "12/12",
       "競走": "中山09R",
       "col2": "特別",
-      "レース名": "葉牡丹賞",
+      "レース名": "黒松賞",
+      "距離": "芝1200",
+      "馬名": "タクティシアン",
+      "騎手": "マーカン",
+      "順位": "9",
+      "賞金": "0",
+      "所有者": "成田厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202606050309&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407305&kettonum=2024106657",
+        "userumalist.do?group_num=0601093409&user_num=407305"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中京04R",
+      "col2": "",
+      "レース名": "未勝利",
       "距離": "芝2000",
-      "馬名": "ヴェトロテンペスタ",
-      "騎手": "ルメール",
-      "順位": "6",
+      "馬名": "ダノンブレイズ",
+      "騎手": "西塚洸二",
+      "順位": "16",
+      "賞金": "0",
+      "所有者": "成田厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202607040404&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407305&kettonum=2024100476",
+        "userumalist.do?group_num=0601093409&user_num=407305"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "デミアン",
+      "騎手": "菅原明良",
+      "順位": "1",
+      "賞金": "820",
+      "所有者": "川村厩舎",
+      "_links": [
+        "http://race.netkeiba.com/?pid=race&id=c202606050407&mode=shutuba",
+        "umaracelist.do?group_num=0601093409&user_num=407303&kettonum=2024108228",
+        "userumalist.do?group_num=0601093409&user_num=407303"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ヘイヴァイタヒチ",
+      "騎手": "横山和生",
+      "順位": "8",
+      "賞金": "0",
+      "所有者": "ミリオン厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024105929",
+        "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ホウオウシュウ",
+      "騎手": "プーシャ",
+      "順位": "11",
       "賞金": "0",
       "所有者": "涼子厩舎",
       "_links": [
-        "http://race.netkeiba.com/?pid=race&id=c202606050109&mode=shutuba",
-        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106354",
+        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106410",
         "userumalist.do?group_num=0601093409&user_num=407306"
       ]
     },
     {
-      "日時": "12/06",
-      "競走": "中山06R",
+      "日時": "12/13",
+      "競走": "中山07R",
       "col2": "",
-      "レース名": "新馬",
-      "距離": "ダ1200",
-      "馬名": "ソメデイストワール",
-      "騎手": "遠藤汰月",
-      "順位": "",
-      "賞金": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ベルウッドワタル",
+      "騎手": "和田陽希",
+      "順位": "12",
+      "賞金": "0",
       "所有者": "ミリオン厩舎",
       "_links": [
-        "http://race.netkeiba.com/?pid=race&id=c202606050206&mode=shutuba",
-        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024106045",
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024102516",
         "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    },
+    {
+      "日時": "12/13",
+      "競走": "中山07R",
+      "col2": "",
+      "レース名": "５００万円以下",
+      "距離": "ダ1800",
+      "馬名": "ウラノグラフィア",
+      "騎手": "マーカン",
+      "順位": "13",
+      "賞金": "0",
+      "所有者": "涼子厩舎",
+      "_links": [
+        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106700",
+        "userumalist.do?group_num=0601093409&user_num=407306"
       ]
     }
   ],
   "special_regist": [
     {
-      "日時": "12/05",
+      "日時": "12/19",
       "競走": "中山09R",
       "col2": "特別",
-      "レース名": "葉牡丹賞",
-      "距離": "芝2000",
-      "馬名": "ヴェトロテンペスタ",
-      "所有者": "涼子厩舎",
+      "レース名": "ひいらぎ賞",
+      "距離": "芝1600",
+      "馬名": "トゥザファイナル",
+      "所有者": "ミリオン厩舎",
       "_links": [
-        "http://umachu.com/r/26/06/060501_09.html/",
-        "umaracelist.do?group_num=0601093409&user_num=407306&kettonum=2024106354",
-        "userumalist.do?group_num=0601093409&user_num=407306"
+        "http://umachu.com/r/26/06/060505_09.html/",
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024106404",
+        "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    },
+    {
+      "日時": "12/19",
+      "競走": "阪神09R",
+      "col2": "特別",
+      "レース名": "ポインセチアＳ",
+      "距離": "ダ1800",
+      "馬名": "エピドゥブレ",
+      "所有者": "前田厩舎",
+      "_links": [
+        "http://umachu.com/r/26/09/090505_09.html/",
+        "umaracelist.do?group_num=0601093409&user_num=407310&kettonum=2024106275",
+        "userumalist.do?group_num=0601093409&user_num=407310"
       ]
     }
   ]
