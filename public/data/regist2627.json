@@ -227,7 +227,7 @@
       },
       {
         "name": "ツリートッパー",
-        "active": true,
+        "active": false,
         "sire": "ドレフォン",
         "dam": "ナターレ"
       },
@@ -257,7 +257,7 @@
       },
       {
         "name": "セイルトゥグローリ",
-        "active": true,
+        "active": false,
         "sire": "エフフォーリア",
         "dam": "セイリングホーム"
       },
@@ -515,7 +515,7 @@
       },
       {
         "name": "ケンシロウワールド",
-        "active": false,
+        "active": true,
         "sire": "Violence",
         "dam": "Colby Cakes"
       },
@@ -534,7 +534,7 @@
       {
         "name": null,
         "active": false,
-        "sire": "母リカビトス",
+        "sire": "ロードカナロア",
         "dam": "リカビトス"
       }
     ]
@@ -617,7 +617,7 @@
       },
       {
         "name": "オールベット",
-        "active": true,
+        "active": false,
         "sire": "キズナ",
         "dam": "エスティロタレントーソ"
       },
