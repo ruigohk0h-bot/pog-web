@@ -46,6 +46,15 @@ jobs:
         with:
           path: dist
 
+      # GitHub側の一時的な障害（artifact metadata取得失敗など）で落ちることがあるため、1回だけ再試行する
       - name: GitHub Pages にデプロイ
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: GitHub Pages にデプロイ（再試行）
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: GitHub Pages にデプロイ（再試行実行）
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
