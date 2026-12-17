@@ -29,7 +29,7 @@
       },
       {
         "name": "ヘイヴァイタヒチ",
-        "active": true,
+        "active": false,
         "sire": "ナダル",
         "dam": "タヒチアンダンス"
       },
@@ -47,7 +47,7 @@
       },
       {
         "name": "ソメデイストワール",
-        "active": false,
+        "active": true,
         "sire": "マインドユアビスケッツ",
         "dam": "ミラクルレジェンド"
       },
@@ -131,7 +131,7 @@
       },
       {
         "name": "ラキアーヴェ",
-        "active": false,
+        "active": true,
         "sire": "ルヴァンスレーヴ",
         "dam": "クラーベセクレタ"
       },
@@ -197,7 +197,7 @@
     "horses": [
       {
         "name": "デミアン",
-        "active": true,
+        "active": false,
         "sire": "Flightline",
         "dam": "Mira Alta"
       },
@@ -293,7 +293,7 @@
       },
       {
         "name": "タクティシアン",
-        "active": true,
+        "active": false,
         "sire": "サリオス",
         "dam": "モルジアナ"
       },
@@ -341,7 +341,7 @@
       },
       {
         "name": "テンブレイクワン",
-        "active": false,
+        "active": true,
         "sire": "Volatile",
         "dam": "Nothing But Tom"
       },
@@ -383,7 +383,7 @@
       },
       {
         "name": "ウラノグラフィア",
-        "active": true,
+        "active": false,
         "sire": "ナダル",
         "dam": "リュラ"
       },
