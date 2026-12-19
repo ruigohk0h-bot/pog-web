@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/19 19:40",
+  "updated": "2026/12/20 00:00",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
@@ -188,34 +188,5 @@
       ]
     }
   ],
-  "special_regist": [
-    {
-      "日時": "12/19",
-      "競走": "中山09R",
-      "col2": "特別",
-      "レース名": "ひいらぎ賞",
-      "距離": "芝1600",
-      "馬名": "トゥザファイナル",
-      "所有者": "ミリオン厩舎",
-      "_links": [
-        "http://umachu.com/r/26/06/060505_09.html/",
-        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024106404",
-        "userumalist.do?group_num=0601093409&user_num=407309"
-      ]
-    },
-    {
-      "日時": "12/19",
-      "競走": "阪神09R",
-      "col2": "特別",
-      "レース名": "ポインセチアＳ",
-      "距離": "ダ1800",
-      "馬名": "エピドゥブレ",
-      "所有者": "前田厩舎",
-      "_links": [
-        "http://umachu.com/r/26/09/090505_09.html/",
-        "umaracelist.do?group_num=0601093409&user_num=407310&kettonum=2024106275",
-        "userumalist.do?group_num=0601093409&user_num=407310"
-      ]
-    }
-  ]
+  "special_regist": []
 }
