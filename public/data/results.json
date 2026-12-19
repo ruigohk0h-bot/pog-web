@@ -64,6 +64,38 @@
     "_ts": "12/19"
   },
   {
+    "date": "12/19",
+    "venue": "中山",
+    "race": "ひいらぎ賞",
+    "course": "芝1600",
+    "surface": "turf",
+    "dist": 1600,
+    "horse": "トゥザファイナル",
+    "player": "P04",
+    "order": 6,
+    "grade": null,
+    "local": false,
+    "rawPt": 0,
+    "turfPt": 0,
+    "_ts": "12/19"
+  },
+  {
+    "date": "12/19",
+    "venue": "阪神",
+    "race": "ポインセチアＳ",
+    "course": "ダ1800",
+    "surface": "dirt",
+    "dist": 1800,
+    "horse": "エピドゥブレ",
+    "player": "P01",
+    "order": 1,
+    "grade": null,
+    "local": false,
+    "rawPt": 1700,
+    "turfPt": 0,
+    "_ts": "12/19"
+  },
+  {
     "date": "12/13",
     "venue": "中京",
     "race": "未勝利",
