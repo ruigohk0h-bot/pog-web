@@ -176,6 +176,22 @@
     "_ts": "12/19"
   },
   {
+    "date": "12/16",
+    "venue": "川崎",
+    "race": "第77回全日本2歳優駿",
+    "course": "ダ1600",
+    "surface": "dirt",
+    "dist": 1600,
+    "horse": "ウィンターブリーズ",
+    "player": "P07",
+    "order": 1,
+    "grade": "JpnI",
+    "local": true,
+    "rawPt": 6000,
+    "turfPt": 0,
+    "_ts": "12/16"
+  },
+  {
     "date": "12/13",
     "venue": "中京",
     "race": "未勝利",
