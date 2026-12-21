@@ -1,5 +1,14 @@
 [
   {
+    "horse": "ライデン",
+    "player": "P03",
+    "title": "フタバライデン プロフィール｜競走馬データ - 東スポ競馬",
+    "desc": "フタバライデン プロフィール｜競走馬データ&nbsp;&nbsp;東スポ競馬",
+    "source": "東スポ競馬",
+    "date": "2026/12/20",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tZjNZNmwxUERDWmMydHRNS1U5Z2hDdFJQSVhOell5MXhPTHlXV19NdXdLaHRCMTU4ZHR1RWdmUW9kN2JXaTdFLS1velB4U1NRQzlTaXFodk5FaHM?oc=5"
+  },
+  {
     "horse": "クラウドレススカイ",
     "player": "P07",
     "title": "【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 - スポーツブル",
@@ -7,6 +16,15 @@
     "source": "スポーツブル",
     "date": "2026/12/20",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3UExkTE03LVhsN3ItTnFZUDE3aGs5RjVsMDI1bmZrQ29seHd1V3dIaFR1UmY5MWdhSHViU05qUGo4TXIzX1Nz?oc=5"
+  },
+  {
+    "horse": "タクティシアン",
+    "player": "P07",
+    "title": "タクティシアン プロフィール｜競走馬データ - 東スポ競馬",
+    "desc": "タクティシアン プロフィール｜競走馬データ&nbsp;&nbsp;東スポ競馬",
+    "source": "東スポ競馬",
+    "date": "2026/12/20",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9neURjWVJLemVyMUppVW5LOHVDR0Q1RllDRkVSTmZqVVFHbDFVdTlRM0RzQ3E0SmdDd1RKenBBZ3FabW50TlNLRVpNcV80T3hwR21nV19qeDFObVU?oc=5"
   },
   {
     "horse": "クラウドレススカイ",
@@ -20,11 +38,11 @@
   {
     "horse": "クラウドレススカイ",
     "player": "P07",
-    "title": "【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 (2026年12月20日掲載) - ライブドアニュース",
-    "desc": "【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 (2026年12月20日掲載)&nbsp;&nbsp;ライブドアニュース",
+    "title": "【画像】【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 - ライブドアニュース",
+    "desc": "【画像】【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利&nbsp;&nbsp;ライブドアニュース",
     "source": "ライブドアニュース",
     "date": "2026/12/20",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQYmM5a3dfUWZWak5HNU5Mdk1CYzZnUnMtQmFzdmhuVDdsODhPVjlrU1o3emEyMHpPZWhyeGhSeFJEcGhvbFlCZXM0ejBDRWQxS0pFUXhzYXkxNVl1eUE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrOHdQRGNwckVaV2xKSE9ramxLamZDMWNzaFRWU19PRDZTd3B1eEJ4MTRmNzllVnloTzlzMVN0VnAzYWlpX2QwS1JMZ18tTmVQc3huLVZJTzJhT2o3WTlrNjNrTWNQeGpDU3VDb1NKN2VBRjFLQjh3Tlh1WTM?oc=5"
   },
   {
     "horse": "クラウドレススカイ",
@@ -47,20 +65,29 @@
   {
     "horse": "クラウドレススカイ",
     "player": "P07",
+    "title": "【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 (競馬のおはなし) - Yahoo!ニュース",
+    "desc": "【阪神4R】クラウドレススカイが6馬身差圧勝で初勝利 (競馬のおはなし)&nbsp;&nbsp;Yahoo!ニュース",
+    "source": "Yahoo!ニュース",
+    "date": "2026/12/20",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZWFGcC1nQVdqYkthWFlnRmc3ck95dEtlMHBYY1MyNmZodVZfVkgwRXBkTDUxRDdQWW51VnNJNUkzWWJLSnNlVlFldzg2bWxueVR1a2xvUmp2dXdzMFdiUnVEZmgxX3dkajNPb3lwaHBnWmlkMDNtUTNMck1MWWFkZ3VObXhtMkF1dVB0N2tn?oc=5"
+  },
+  {
+    "horse": "タクティシアン",
+    "player": "P07",
+    "title": "タクティシアン データ分析｜競走馬データ - 東スポ競馬",
+    "desc": "タクティシアン データ分析｜競走馬データ&nbsp;&nbsp;東スポ競馬",
+    "source": "東スポ競馬",
+    "date": "2026/12/20",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jZ25iSDNwS3dGSWJ6RGtzMzNRQjByS3pvb1VfQTNCMHZmdGRPelc5MWNMM2pvT1NOVTd0ZlFTMWhiQnpVTXh3bDV3dUVxWE1LVC04aVJPNnh1TUNJ?oc=5"
+  },
+  {
+    "horse": "クラウドレススカイ",
+    "player": "P07",
     "title": "２歳未勝利 クラウドレススカイ | 2026/12/20 阪神4R レース情報(JRA) - netkeiba.com - netkeiba",
     "desc": "２歳未勝利 クラウドレススカイ | 2026/12/20 阪神4R レース情報(JRA) - netkeiba.com&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
     "date": "2026/12/20",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTNBMDByTlZJLXFvWTN3anVtbjB2MnBLRnBrOGplUkl5TUVuU2pleDJjZUJ6bEhqcVQxdWdaN2tHMmpQOVBQdGd3TW5VY2tMdXhOcHdxTEQ5RWEtTTRydDFUemR2cHpHOVJrNmxLTTFLVWRQR1hrWmRLS1hxbG9JYzExRzJEMHJ3bDUwOXd0cw?oc=5"
-  },
-  {
-    "horse": "エピドゥブレ",
-    "player": "P01",
-    "title": "【ポインセチアS】エピドゥブレ 圧巻4馬身差で2勝目 北村友「本当に強い競馬だった」 - UQライフ",
-    "desc": "【ポインセチアS】エピドゥブレ 圧巻4馬身差で2勝目 北村友「本当に強い競馬だった」&nbsp;&nbsp;UQライフ",
-    "source": "UQライフ",
-    "date": "2026/12/19",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON3otbXoxX3F2em5nb2pmRmMwY3JpN0ltU3JsNUw1MkNnRWF3VmVXUE1rNU9SNVV2M2dRVjlFWkl5c3pNdVFuQjBmVEhJaEVmRWE4NEctVWdqMW9BZlhOblh3UElOS3JBZUhyZERBT0t5dWJ1bkVfVnJ4VlRpOTBNenlnTQ?oc=5"
   },
   {
     "horse": "ミクニブレイブ",
@@ -78,7 +105,7 @@
     "desc": "【新馬戦】ミクニブレイブ断然人気に応えて楽々大差勝ち　９年ぶりＪＲＡ勝利の吉原寛「文句なしです」&nbsp;&nbsp;ｄメニューニュース",
     "source": "ｄメニューニュース",
     "date": "2026/12/19",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWpCUWZLSWxlTVNtNVpiSFMyRTVUay12Vy11NXRpeEdOMEhtdWFUam8zWWJ5WGlKVktKUkFueUJDWkI2MjB0eXkyNjFhaXpTUnFCUUZhUlJIOTd0MXBYdk9BN1ZVWDZLcWloQThET2ZkZTJGVjFVS25WVjdyQ1BhUmtCMEdMNVlJRDJxY20zWkZ0ck5DZzZIdC1hLWxQTi1MTkN5dThlSG1QUmFEeXVxWDRRQ1AtMGc0NnUwZnQyMWdxVG1mRUVF0gF_QVVfeXFMUFBlRXAzQjVYcFFCeVFRUXNxRG8wb2VzVFBzZWVrai1uNzNiTDRiUDEyTjdOc3BWbGJUelRJcmVZT0JYMXJPNDJBcThzVzZ0VTR5ZVNIa3IyVTVvZHFvTTc5WllVT0xZQTRjWG1Tb3FHRTNUQlJtUE43QkdhY1NJbw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pWVYtX1hVaE5GMjY2eXpzRGx3bnRKRkkwampmU0FsdU5LOWdnRS1BSGJydUgtYXk4UVZvY0pOaEUtRS16ellvMzlEVXp2TFlGbVkzUTExc2xnaVNLZ0tWa0lSc1pXUjhheW9EZ0RfOGpaWkxfRzR2d3hB0gF_QVVfeXFMUFBlRXAzQjVYcFFCeVFRUXNxRG8wb2VzVFBzZWVrai1uNzNiTDRiUDEyTjdOc3BWbGJUelRJcmVZT0JYMXJPNDJBcThzVzZ0VTR5ZVNIa3IyVTVvZHFvTTc5WllVT0xZQTRjWG1Tb3FHRTNUQlJtUE43QkdhY1NJbw?oc=5"
   },
   {
     "horse": "エピドゥブレ",
@@ -101,20 +128,20 @@
   {
     "horse": "エピドゥブレ",
     "player": "P01",
-    "title": "【ポインセチアＳ】エピドゥブレ　圧巻４馬身差で２勝目　北村友「本当に強い競馬だった」 | 競馬ニュース - netkeiba - netkeiba",
-    "desc": "【ポインセチアＳ】エピドゥブレ　圧巻４馬身差で２勝目　北村友「本当に強い競馬だった」 | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/12/19",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83R3hGRUljNVlXeHhkWTV1N1V4VlZIdHE1X1hWRlhGOVRweTZQTmFSbUt4WkhHay1naXJqQTZxZ0EyNUZSNGRTLVJqdnZrUk80SjhhUlNDY2xFdGJ3Qm93UTVNR3FidmlBOFlaZkFQRmfSAXZBVV95cUxPdXJIWkxfZHZDLVdFZGF2WVFXSHowc2FJbVoyMlBtUnRGRUozZ0llMzNhRURSLTgxYTFFbzA5Q3ZfNjVCeGVyY2tZSnFtVGZYaS0wLXFXbWxNa2JraDVhcU5fcDV1SGMyZllqYkR4TVJRaTVMYm13?oc=5"
-  },
-  {
-    "horse": "エピドゥブレ",
-    "player": "P01",
     "title": "【ポインセチアＳ】エピドゥブレ 圧巻４馬身差で２勝目 北村友「本当に強い競馬だった」 - netkeiba",
     "desc": "【ポインセチアＳ】エピドゥブレ 圧巻４馬身差で２勝目 北村友「本当に強い競馬だった」&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
     "date": "2026/12/19",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41TXBYdVlNUmw5UzdEWkFzNnBPOFdIeXZWeGsyTEtJWHRWQWw2c3lqakpPTlVMaVVTa3d0ZW1OWVZCR1ZqSlpsQmJGRnZ5SVMyU3hUbnN6QkhXVEpMYlp3?oc=5"
+  },
+  {
+    "horse": "エピドゥブレ",
+    "player": "P01",
+    "title": "【ポインセチアＳ】エピドゥブレ　圧巻４馬身差で２勝目　北村友「本当に強い競馬だった」 | 競馬ニュース - netkeiba - netkeiba",
+    "desc": "【ポインセチアＳ】エピドゥブレ　圧巻４馬身差で２勝目　北村友「本当に強い競馬だった」 | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/19",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83R3hGRUljNVlXeHhkWTV1N1V4VlZIdHE1X1hWRlhGOVRweTZQTmFSbUt4WkhHay1naXJqQTZxZ0EyNUZSNGRTLVJqdnZrUk80SjhhUlNDY2xFdGJ3Qm93UTVNR3FidmlBOFlaZkFQRmfSAXZBVV95cUxPdXJIWkxfZHZDLVdFZGF2WVFXSHowc2FJbVoyMlBtUnRGRUozZ0llMzNhRURSLTgxYTFFbzA5Q3ZfNjVCeGVyY2tZSnFtVGZYaS0wLXFXbWxNa2JraDVhcU5fcDV1SGMyZllqYkR4TVJRaTVMYm13?oc=5"
   },
   {
     "horse": "エピドゥブレ",
@@ -126,6 +153,15 @@
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nMXNFc2hKal9vRFBFcW5vLThlTENiMmo3TnN1YUJ1VlI2Wms3UVNWUlZNS1o4ZW9jYWMyTnF1RTV5Tkh6Y2J6czh2MHdZRjdwUS1sa3B2ekN5akV5ZlZHcmc1a0ZKV0pIbG45VlVlYndMNzcyWXlWYkZB0gF_QVVfeXFMT2pQX0tDUDlKclVsRWc3ZjFfYkhDWXNqb3hmcUdMUzBiTWpueU52NFNwQ1VuR2ItNkxBa0NpaTl5T2lRc3Y0Zy1ZNGJPc3J0aUpSc1g2TFNpd0xHalk4cE1keHBYZDhGbEtwMlphdTVoNWo0YVlPSi11TkdEcXBkcw?oc=5"
   },
   {
+    "horse": "ミクニブレイブ",
+    "player": "P04",
+    "title": "【新馬戦】ミクニブレイブ断然人気に応えて楽々大差勝ち ９年ぶりＪＲＡ勝利の吉原寛「文句なしです」 - デイリースポーツ",
+    "desc": "【新馬戦】ミクニブレイブ断然人気に応えて楽々大差勝ち ９年ぶりＪＲＡ勝利の吉原寛「文句なしです」&nbsp;&nbsp;デイリースポーツ",
+    "source": "デイリースポーツ",
+    "date": "2026/12/19",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GNEZqMVBYSjdxNmtxalh0RUh5RUp1eWxtQmpfUzEzOGlBSDlHeTlyeXF1dHNtUjV1YW8zaVk3MktLWE8xMUhyYkhyN3FLazM2OWdyZkVkdHgxQ2NXSkY4eWNac01lQmdRMENva0RuRQ?oc=5"
+  },
+  {
     "horse": "エピドゥブレ",
     "player": "P01",
     "title": "【ポインセチアS】エピドゥブレ　豪快に突き抜け2勝目　高野師「言うことなし」 - ｄメニューニュース",
@@ -133,6 +169,15 @@
     "source": "ｄメニューニュース",
     "date": "2026/12/19",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmQzWG9nMlNLUGVCOVMtYXM3MFJKVDVRX2M0QXppSjd2NkFTaWJvbmExNDBvSlFZaHdETU5YNXExVUgwQ1F5U3lsZ3BfUlU5YTZoMVFXZ3QwMjVtTmNaTVVJQWtMYVhObzYxcDIwZzBLX21vSnBWYWJkVTJGdEtfUDlhdkQ3cTlUUTV6QnJn0gGTAUFVX3lxTE9wdkw4b3RIcHBfWUlpY3lyU0NSSi1VR0s4Ul80NW40XzhUWldMcXVQWjF4SG5DRFFXNjBONlZTSmRiRmM4WGFMSTFHWkl6ZWYzZFV2OEVOQXAyLWJwZjlwZU9XRktEMTAxaVF4LXU2MVBqVXluR1pYNlFjZmdVY21KY1BsdTFseVVKTTVxUVRHN3dYNA?oc=5"
+  },
+  {
+    "horse": "ミクニブレイブ",
+    "player": "P04",
+    "title": "【中京新馬戦】ミクニブレイブ　断然人気応えた!　鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」 - ｄメニューニュース",
+    "desc": "【中京新馬戦】ミクニブレイブ　断然人気応えた!　鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」&nbsp;&nbsp;ｄメニューニュース",
+    "source": "ｄメニューニュース",
+    "date": "2026/12/19",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT0xMelpfQW93VW5jd1EybE1pMXlobDRyRE5SSkZyNVVWOXp2dElfekU2RDQzWGhnXzNMY0NaVE9OVmJseXFWRDdpRE84ckxSN2J5T3hfMW0xLWU0UTEwU1lrMGFYMW9kNkUzYnctSVctbHdOX2dRUlRhZVVnTXNfWnZMSFhlNFY3RlF2TlRyUjlwMFVvV1VDTVJ2QWx2aFZ5c09JWlZsY01nNWVkMEVpODNZc1dNS0gtZDNzbThZVDlEMVl3c0ExZzlWU2VkMVVGZTV3NXFhYzAwZTVFa3UzR2lkQdIBkwFBVV95cUxPekZsdGNrYVNWMUxKNHNkQjNHczA5NUt3N3RWaHFlS0xha3N6aFdkdHBVUGpDbGxvLXFlZXhLR2JKMFlZTEpRMGM4b01tbFlxMTBOemFkS1h2S1d5WnlQRmdyS01TdDZwbndCQXFpdEtubW0yOWpOWE1MLVI5WVNmVFV0bXB4N3BNajJPRjRnUE4xYVU?oc=5"
   },
   {
     "horse": "エピドゥブレ",
@@ -146,11 +191,11 @@
   {
     "horse": "ミクニブレイブ",
     "player": "P04",
-    "title": "【中京新馬戦】ミクニブレイブ 断然人気応えた! 鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」 - スポニチ Sponichi Annex",
-    "desc": "【中京新馬戦】ミクニブレイブ 断然人気応えた! 鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」&nbsp;&nbsp;スポニチ Sponichi Annex",
-    "source": "スポニチ Sponichi Annex",
+    "title": "【画像】【中京新馬戦】ミクニブレイブ 断然人気応えた! 鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」 - ライブドアニュース",
+    "desc": "【画像】【中京新馬戦】ミクニブレイブ 断然人気応えた! 鞍上・吉原は9年ぶり勝利に歓喜「パーフェクト」&nbsp;&nbsp;ライブドアニュース",
+    "source": "ライブドアニュース",
     "date": "2026/12/19",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEJab19YYUJUV3lTT0U1SnJKRWxQX1VYZUljX1U0TFc3bl90d2lHbG1YWUxUWWw1eGEtcHRObjJjbjRzaFFWaEppVWxaYVVvb3BmTGJYQ0xWVWtwX19hckxRSkRJS0d2bFFTalJFY3BoeDZwb0h5X0YtSjJ2cWxzd1RtZTQ0NG5PSlk4Rg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzMXJPRnJ4aGRfSlFmZFlaNEx1NTNpcDIzMHBldUtjeEJEbkxaSHNhT0dQTk9IRUxwOTJfdG82ZXlqUW5hWTlFVHYtXzRDdWhRUHRRREdjNXpFV0tQMkVGcjE4NUZSdnhwTzFjMUxjS0RibjA3NURrajhWS1Q?oc=5"
   },
   {
     "horse": "ミクニブレイブ",
@@ -213,7 +258,7 @@
     "desc": "【2歳新馬・中京5R】断然人気のミクニブレイブが大差勝ち 吉原騎手「新馬としてはパーフェクトな内容」（写真・画像 1/1）&nbsp;&nbsp;サンスポ",
     "source": "サンスポ",
     "date": "2026/12/19",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3dNdzgtSWRWcFlYckZqQWdmLVlSMWFYa1NVVVVhbTZLb1gxeHF0UVJNTnlQZldna0NaQjhJaTZSREduSkhrV29ZMW0yRXNWUW1TSFYyNl8tR0J1VW8yZXRVR0wyVnplM3lRWDlXN0QtRUM4dTRuM0tFTzlmZ1d2RmlFQ3hVdE9zWUpkOE55UFJEdDBCdjIxaWduVERVVVFTaXlWMENWcFVGOHBSamM4S1ZR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXdsYkh6Y1NFRDB3VzJ4cUdyZlJnU3htQ1h1LWhQMmg0VlQ5dUJ4LWNqYl9ESkd2SFBycGozY0s0U1hTamxGVjZtYmIyRXdxQ1J1c1BHbU04ZS1tRzhZdm9vdGhZVEVlSFpvTnlrd0xkcWlXNHVzNTlsMzlnNWRoMmlScGQ0MWxjZVR4SGdlVW1GUnRoNU5TWmk2eEpESEk2TklIaE10X0pNNmdIY1IwZmRjNA?oc=5"
   },
   {
     "horse": "ライデン",
@@ -619,6 +664,15 @@
     "source": "東スポ競馬",
     "date": "2026/12/17",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMWpYLWhqYy1zRDFMN29TOW80UG1XNDZ3YmxKM3M2WFB1WmxQdDMwcHk5R0lIUXYySEFQMDJSNl9hQ0dfWFpzSkx5cnhxbzZBODg4NWNwbkM0VS1WM1kzTURNWWxOZGdWN1FDd2FCUjJLaV9hX0Q0?oc=5"
+  },
+  {
+    "horse": "ヴィルダースヴィル",
+    "player": "P05",
+    "title": "ヴィルダースヴィル データ分析｜競走馬データ - 東スポ競馬",
+    "desc": "ヴィルダースヴィル データ分析｜競走馬データ&nbsp;&nbsp;東スポ競馬",
+    "source": "東スポ競馬",
+    "date": "2026/12/17",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ESUtlS0VFb0Uxc2Z5SWZKejJyX2tFaEdmWFl6QlRSemJzTzNIaXkxWHhyVVY0Ul83b1FyNkRUbXlCdGFtSVFuMUpuYXR1S3lDX0Z4QVk4RUx6cnNN?oc=5"
   },
   {
     "horse": "レッドマウロア",
@@ -1080,6 +1134,15 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnZNT2t4UnE3Zm04WDhKR0FBM3l0NjhwUWNVWHZNRDgzQlJuUlpEX1RCcVFVNHV0dFpub0tpQ3FrdGFDcUFRcEltYWZvYWZJazVWT2RCNWJzYjN0cTVadVp6TzZYYXktaTJNckxMcjlicHRMRXBJNF9zMFJMSk4yZGk2LTlFQzAyR2JJS2FhOEM1OFZ3N2NkRDNLamRHb3VabGViZ3RlT1daUTg?oc=5"
   },
   {
+    "horse": "ヴィルダースヴィル",
+    "player": "P05",
+    "title": "２歳未勝利 ヴィルダースヴィル | 2026/12/19 中京1R レース情報(JRA) - netkeiba.com - netkeiba",
+    "desc": "２歳未勝利 ヴィルダースヴィル | 2026/12/19 中京1R レース情報(JRA) - netkeiba.com&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/16",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQXVaR0Z3OG04SW1DZUdORGZnUUpoWGxuSDFRbnE2bU5wenFrc3VXUmRTN1VUSzFCMnJSM0RwcUZqT053SDZOeTJHa0xmNjNvbVhfZk1XRU1IT0FNQXl3TDRrSThWTlpxQ1M1Ym5oRmstUk9MN2V5dHppcWJOT2hGNXpPeFVWcWEzQ05ZeGFGYjNGclhBaVRhc1JTTHV1QmdTdEJqZDdPSDY?oc=5"
+  },
+  {
     "horse": "ウィンターブリーズ",
     "player": "P07",
     "title": "【川崎・全日本2歳優駿2026】地方競馬重賞展望 先行力あるウィンターブリーズが中心 - 競馬予想のウマニティ",
@@ -1096,15 +1159,6 @@
     "source": "サンスポ",
     "date": "2026/12/15",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUklvU19Nc2NkU3A1OFUtY3FmSDVJRG9Cdjh2RmRDTVZDZ29kbFJLVGFod2xFUDlESk5pV0pHaXdJRk5ycUdDelVycERKdjFuaUtsSDlpa1JFX3ozQTZtWGRYQlE1R2tLSGNjMmhGMFdpLVQ2RklaUnlwenF5N3g0VHEyUG1CYlk?oc=5"
-  },
-  {
-    "horse": "クロダテ",
-    "player": "P03",
-    "title": "クロダテレース後短評 - netkeiba",
-    "desc": "クロダテレース後短評&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/12/15",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0JaUVpQQUJjemRrODVkZGVsY0R1ZEJrZ2wyWDdNRlVtRjRsaDJoSi1BdTZCZXhicEdWMUFiRE04Ujd3ek40UXgtSnk1QlBuc09zdjY5Z1hNSngtLVg5d0huSllZdm5JYkZQbk5IN2JhMFZvUDdWUmpKVEJ1SVdqVzlxOVpTaDRwNEE?oc=5"
   },
   {
     "horse": "オメガマサヤ",
@@ -1159,15 +1213,6 @@
     "source": "netkeiba",
     "date": "2026/12/15",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85RDRzNGFQUjQ3andEd1BmekIzR2U3SDRyUktpNENXV2xvZGF1TWlpSFZjQ3c2ODBoQU5YRzJMQ3RlNTBLc2tJVTBiLW5vakNHRlV0OXZxenJySE90eDlVRzRSem5SZHVQanF4VlgxZ1psSFk?oc=5"
-  },
-  {
-    "horse": "クラウドレススカイ",
-    "player": "P07",
-    "title": "クラウドレススカイの調教タイム - netkeiba",
-    "desc": "クラウドレススカイの調教タイム&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/12/15",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzI1TlN4RENWXy1YZmVUVmVzRUk3VWVlVXVlQ2J2S005WVVsOTF5ZXdTZ1J0aUhGY09SOGx1UTdqYzIwMjlwenRBcm1nY0Zqdl91UTBKVTFQTWRkR1NuWjcyWVRDWmtpZVU2dHNUY21OOUFsYmFfMmFwcjhwc0xqLVFSWUVlQTF3akZR?oc=5"
   },
   {
     "horse": "ウィンターブリーズ",
@@ -1235,6 +1280,15 @@
   {
     "horse": "ウィンターブリーズ",
     "player": "P07",
+    "title": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番 - ｄメニューニュース",
+    "desc": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番&nbsp;&nbsp;ｄメニューニュース",
+    "source": "ｄメニューニュース",
+    "date": "2026/12/13",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFFsRDY5ZWFRcll1OF9iZDNFUmxXdnozRjFodUNPOHUxX0I2bU1aZU0wMkhFZTlDdGtGc3pVN0xySVI4My1yOXFIZEZJMzZmbDV3LWxYMy1KQnliOEZSZ2JaUG9zbUNuSVRidHZoeVpaNEF6T3NtRG5PZURfTmxoMVFyWXJfZzjSAYwBQVVfeXFMTXdGNHlPa2pfT0dCc255dVJNUExMNllMNUxSb3lWdVVXQ2d6ZElCX0tyeXQ2VUg1aDdMcUhTNjl1eFFNeUgzcGlBcFRfTThibVBNMzlpRHFRMHRSMmxIUjVxdTB5R3Q0a0s1SVBqRHlJbVRwR0hkLXpUTEp2WjRtOWYzLW5aN3J3a2VCWk8?oc=5"
+  },
+  {
+    "horse": "ウィンターブリーズ",
+    "player": "P07",
     "title": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番 (2026年12月14日掲載) - ライブドアニュース",
     "desc": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番 (2026年12月14日掲載)&nbsp;&nbsp;ライブドアニュース",
     "source": "ライブドアニュース",
@@ -1262,15 +1316,6 @@
   {
     "horse": "ウィンターブリーズ",
     "player": "P07",
-    "title": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番（競馬のおはなし） - Yahoo!ニュース",
-    "desc": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番（競馬のおはなし）&nbsp;&nbsp;Yahoo!ニュース",
-    "source": "Yahoo!ニュース",
-    "date": "2026/12/13",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxSHFfUHFtRmRoNEl1RmdWd3JFYWNOWk5iU2JnaHM2anBHMmlhRG9vcFNOTEF6d2hQdWhIaWlTTTNYT1V0X2VROGx0YXIxVG4zMXMxamVzWnZ3aGl2VFNDd0tzV2xYbWdKZ25aUFZBQm8wMk1rVG5Sb3RaWTUxX2c?oc=5"
-  },
-  {
-    "horse": "ウィンターブリーズ",
-    "player": "P07",
     "title": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番 (競馬のおはなし) - Yahoo!ニュース",
     "desc": "【全日本2歳優駿】ルメール騎乗、ウィンターブリーズは4枠5番 (競馬のおはなし)&nbsp;&nbsp;Yahoo!ニュース",
     "source": "Yahoo!ニュース",
@@ -1285,6 +1330,15 @@
     "source": "競馬のおはなし",
     "date": "2026/12/13",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GcE10SXpTd29oaWlidW9WenpSSzFia09uMmFmZURqYmpWb1U2YkNvT3FrLXBrMUR5MGt2NndQT0ctY2Q0UUVF?oc=5"
+  },
+  {
+    "horse": "ウラノグラフィア",
+    "player": "P06",
+    "title": "２歳１勝クラス ウラノグラフィア | 2026/12/13 中山7R レース情報(JRA) - netkeiba.com - netkeiba",
+    "desc": "２歳１勝クラス ウラノグラフィア | 2026/12/13 中山7R レース情報(JRA) - netkeiba.com&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/13",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0Rhc0FiWDZyN1Y1TFVjMWtGSGd6ekNVV09wYWFPTVJLME5iMktieV9hSDNKRU1xaElOaGFrOUl6WTFVRjVwM3kyRW5IMTRvMzZSOFZkSjBvajBJVjA2aVh2dEFFbHFsRm1sUE9hamtkRXpWX0E4TWQ0bnZaYUktWjRFQkdfOTRGZGRQazZDbw?oc=5"
   },
   {
     "horse": "デミアン",
@@ -1334,20 +1388,20 @@
   {
     "horse": "デミアン",
     "player": "P02",
-    "title": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン ここは初ダートで一変の予感 - netkeiba",
-    "desc": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン ここは初ダートで一変の予感&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/12/13",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wZmFUeEV2aU40dUhOY0Iwa3BPT3ZuVmhsRmZCSURYcW1zWldvOG55S1BXMUpqanZuNXFEeURiNWNSQnhDMGxWLUsyZ0d3NDNSelRtQklTUVFma1J3Z1Vv?oc=5"
-  },
-  {
-    "horse": "デミアン",
-    "player": "P02",
     "title": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン　ここは初ダートで一変の予感 | 競馬ニュース - netkeiba - netkeiba",
     "desc": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン　ここは初ダートで一変の予感 | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
     "source": "netkeiba",
     "date": "2026/12/13",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pdnpsU1BlRW54RGFnYVBOVFpYTEUyRUFxTjlqVnRudnVnamZ0alo1TTJId3JoTUNER3BZNC11WWx4TnpMUWhKRjYyYXNHLVl4MTVnenlqMklnbERlVndZbU1ubUJpYjVOMUgzRjFMU2LSAXZBVV95cUxOYk52dmxQcHBoYjZJcF91Tkd0WDRhNEdQYVdmazRLcnRGUFRiTy1FdTctVlJwakRqQnJnTTJwUWVmR3JlWFp5QWF4VEl4ZDI0V280b3Y2cWZibWNnZEc0a1NSUlZUT0xtVXdhY2hjRFRkVVVGbzVn?oc=5"
+  },
+  {
+    "horse": "デミアン",
+    "player": "P02",
+    "title": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン ここは初ダートで一変の予感 - netkeiba",
+    "desc": "【13日の注目・中山7R】怪物フライトラインの世界初勝利を挙げたデミアン ここは初ダートで一変の予感&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/13",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wZmFUeEV2aU40dUhOY0Iwa3BPT3ZuVmhsRmZCSURYcW1zWldvOG55S1BXMUpqanZuNXFEeURiNWNSQnhDMGxWLUsyZ0d3NDNSelRtQklTUVFma1J3Z1Vv?oc=5"
   },
   {
     "horse": "ウィンターブリーズ",
@@ -1420,6 +1474,15 @@
     "source": "netkeiba",
     "date": "2026/12/09",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN1VUdHp1MlZIM3hzaG8wTE9lLXVTOE92YWxaQUh0bUxzM3VqMUFpdHBJMERZeHJlaHI2ankyV3dvOXU3Yk9nS2duNkM1VVIyM2NRaUpDRUtUSUZTOXo3bU5tZDRVbXJpcmpSMG9iSVJ6N0tSTXRKYnk2MndNQjdWdmcycl83bUw1LUtsTURXbm1EY0Jabnc?oc=5"
+  },
+  {
+    "horse": "ダノンブレイズ",
+    "player": "P07",
+    "title": "ダノンブレイズ掲示板投稿者ランキング - netkeiba",
+    "desc": "ダノンブレイズ掲示板投稿者ランキング&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/08",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWI3ajRZdjVlYWhRNm5SMG1aN3Z6WExnemJrZFNvaGpCVWUxZzFjZF83VE5MTzNIbzNzNmJXU09KeTI1YkFsSVJYRWV0OWtGeU9aemxXQlhJTjd1aUE5cTg3cHk5OVdfQVFoODQ3YzJOUnlhbFFuUUZoREV0QQ?oc=5"
   },
   {
     "horse": "スターシーカー",
@@ -1501,6 +1564,15 @@
     "source": "netkeiba",
     "date": "2026/12/06",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hN2wtV3RuUXpBQTg4WDBobkdLVHFNZE1tdUFLM0dHVkdGdFo1STgtS2k0SDlwUEczWWNNcXZFWnZsNDdzdTNxQ0VJNnhwaDRJWnNrNU5TUXdSbkNsVFZ2MjgxckNocWFhYzM5TlZOZHNTelZtbnY3VXA5enpQUQ?oc=5"
+  },
+  {
+    "horse": "タイセイシュペール",
+    "player": "P01",
+    "title": "タイセイシュペール掲示板投稿者ランキング - netkeiba",
+    "desc": "タイセイシュペール掲示板投稿者ランキング&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/12/06",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50V2R0c3lqUXVrTDE1dmE2aU5zWDlidWc1R2YtUG1YaFhxS1NZRkxvT0ZPYk4yd3hCYmVkRzJxejJWeHUzZWpUbnkxc3VOQzZ4RW0yT1dFb2l0ZlBYLURyMWNScVN0cV82VFdQc056cjBBbk1iTVZnRzBnT1hoQQ?oc=5"
   },
   {
     "horse": "イシュナック",
@@ -1701,15 +1773,6 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVBoRGFHR1lUbWUwOHN2cllKbFpjLTgwNlp1cWRxcWpJdld5eTJnZFBYdXY3QUEyU2QwUkhKT0g2RV9KMm1VNVRVcFFOZ053bWtrRmtDQWNhS29fNzJieUxPcGpNczA1YlROOE5BVDhlaEJ6U29tQUtBeWZTVW00OG5uTkJxQmIzWld1RTFpU0RqWWJENnc?oc=5"
   },
   {
-    "horse": "ヴァグラム",
-    "player": "P05",
-    "title": "ヴァグラムの写真一覧 - netkeiba",
-    "desc": "ヴァグラムの写真一覧&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/11/22",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmpwS0xtM2RIMXQxd2lpSlRuLVdtZVhKOVQyaFF6U0gwY2xab2FPcWhNcl9XdzJPRmZNRGlEckRodlA1QTc0Y2JxYm5EVkNNTWpKQ1ZkZEVLeGd4OUVmVDBNVGZOUXJoMVFHSzhwa3NXVURJbnowVXdiQ3E3dEdqbUV0bUhFM1FRV1NRWW11cnhseG9lZFE?oc=5"
-  },
-  {
     "horse": "クラウドレススカイ",
     "player": "P07",
     "title": "クラウドレススカイの個別ラップ｜競走馬データ - netkeiba",
@@ -1825,6 +1888,15 @@
     "source": "netkeiba",
     "date": "2026/11/12",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sbjRpbllsb1drQXl6ZVFCRFpXcjVZZjhaV0RoVHlWRlZmTFdvR1RKdnlSSjdQbFNaRHJ4M1RfcThEb0JBRFpxWkhLbTQyWTNxbVY5LU01dms4UVh0VWJMbDdjUUcxMWdVbUlySVdVMA?oc=5"
+  },
+  {
+    "horse": "セイルトゥグローリ",
+    "player": "P02",
+    "title": "セイルトゥグローリの個別ラップ｜競走馬データ - netkeiba",
+    "desc": "セイルトゥグローリの個別ラップ｜競走馬データ&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/11/12",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01LXNjaWZORG56VTc1Rnp4SURMNjFKX090NThyM2xlSnd3T3o1NW5MQmpTb1pUZnRoVXhiZWZCS0c1cnRYZ2xRenBqYVJoWjZKM0ZVWFJseDYwTklJa2k4bkNUTXdtQ2QwX1hOUlNWOA?oc=5"
   },
   {
     "horse": "ゼットターム",
@@ -2004,7 +2076,7 @@
     "desc": "レイデオロ産駒エスクアドラの鹿戸師は「東京に替わってどんな競馬するのか楽しみ」／百日草特別&nbsp;&nbsp;日刊スポーツ",
     "source": "日刊スポーツ",
     "date": "2026/11/04",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wOElQN2cxc3lnWjQtQ3JKaVEya3J3TnN0b1VCN3dZaUJ3cHdTelZEUVpMUURUVE5tdmhkSDVnd0ZKcklQN3M0QU5senFIbzBHc19hTmlNTjVPT01wVHFwbDhFQ1ZwbHZvQlBzU9IBdEFVX3lxTE5EVnc3UURIS0dKRDF4UVdMVG1mUWNmZ0lmMjhaRW9GZS1YUVJLMkpjSXB6ckNYT2k5UnZtandkdG1aaEs1WURTR0xyUjRMbm1wWjZKTWllcUs5S1ZxbWpGSHVfb0hIMHBIeTVmUmpXY1lmdzZ5?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvX2tRelNIZHQzVFhyWTAtYmZmQkFjM2phblYwMklOLUtfQkRmQTFLa2NVbXc1a0V6ZmhLd2dlX0dkM0Z1QktpYVdxaUc2amZjNmc4T3VSVGI3VURyRUVUY1FhU3RvVGxQckFtcmlGNTRxaE1zMjFFOTN1RWNoZ9IBdEFVX3lxTE5EVnc3UURIS0dKRDF4UVdMVG1mUWNmZ0lmMjhaRW9GZS1YUVJLMkpjSXB6ckNYT2k5UnZtandkdG1aaEs1WURTR0xyUjRMbm1wWjZKTWllcUs5S1ZxbWpGSHVfb0hIMHBIeTVmUmpXY1lmdzZ5?oc=5"
   },
   {
     "horse": "オールベット",
@@ -2207,20 +2279,20 @@
   {
     "horse": "ヘイヴァイタヒチ",
     "player": "P04",
+    "title": "ヘイヴァイタヒチが抜け出し３馬身半差勝利 西村騎手「色々と経験できて良かった」／新馬戦 - ２歳馬特集 | 競馬写真ニュース - 日刊スポーツ",
+    "desc": "ヘイヴァイタヒチが抜け出し３馬身半差勝利 西村騎手「色々と経験できて良かった」／新馬戦 - ２歳馬特集 | 競馬写真ニュース&nbsp;&nbsp;日刊スポーツ",
+    "source": "日刊スポーツ",
+    "date": "2026/10/24",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGFjQkdtYnNZMnFweWRhY0JHRjFCckVCYzVpVFdad0tIV0owTUcyN3hadWlJaWlMSy1DQVVTVXc3WDFaMVRoSXlsNlBkQndMUGNvekN2YWFNSDFXMGxkeTVueEFuWEtMSmt3dENwRFNRaGR4cUZwRlpuMkxuRUloVFRBcC1sZkVoS2x3?oc=5"
+  },
+  {
+    "horse": "ヘイヴァイタヒチ",
+    "player": "P04",
     "title": "【2歳新馬・東京4R】ヘイヴァイタヒチが危なげなく3馬身半差で快勝！ 西村騎手「きょうはいろいろ経験ができて、よかったです」 - サンスポ",
     "desc": "【2歳新馬・東京4R】ヘイヴァイタヒチが危なげなく3馬身半差で快勝！ 西村騎手「きょうはいろいろ経験ができて、よかったです」&nbsp;&nbsp;サンスポ",
     "source": "サンスポ",
     "date": "2026/10/24",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTFVT09FTzJyQ2dCeWM5REFTMlFsUVBZMDlXMTU2QXQydFREdHktZnJlMDYwT2c1bnk0UTBKS0NoSU5MTTdSaDktQ0VkMEhCQUdwSk9UdVQ2TzRtWVNqYWM3b0w2YkpROWUwWG9kUS1Uekp6MEpsa3kxcEVYc1pFZUNvS002cU0?oc=5"
-  },
-  {
-    "horse": "ヘイヴァイタヒチ",
-    "player": "P04",
-    "title": "ヘイヴァイタヒチが抜け出し３馬身半差勝利 西村騎手「色々と経験できて良かった」／新馬戦 - ２歳馬特集 | 競馬写真ニュース - 日刊スポーツ",
-    "desc": "ヘイヴァイタヒチが抜け出し３馬身半差勝利 西村騎手「色々と経験できて良かった」／新馬戦 - ２歳馬特集 | 競馬写真ニュース&nbsp;&nbsp;日刊スポーツ",
-    "source": "日刊スポーツ",
-    "date": "2026/10/24",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1ZQRG1nenROQkpYeFhSM19UTmtVTTVmR3VyMVB5aHBKbHZRS3ZlbF8xQVNfLTZNaFBFdGVwX0FmSUV4VzZyamo4OVBqRFpqWXFIM1ExM0VYam5ZYWg1QXE2d2Z6dXRjUXpFUnZvQVZnXzZBSnVZcEwwcElHeUR3bHpWcGdFQmlySnJB?oc=5"
   },
   {
     "horse": "ヘイヴァイタヒチ",
@@ -2277,24 +2349,6 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJkZzBuTXRBeVFyc1ZhTElBal9HVlRXWEdVRXdIUUQ4WUFRNmZURUxiWWZfMFg4aTBBaDNxNmU5M3NhWThvcjVvcFhORDdCRkE0MEt3TzJlN2JiMnVKUVdtRTVVRGFZaVF2ZVZIV0FQTC1FMXBGTW5ONlFPWFZ4SzlDZ3FkOFk?oc=5"
   },
   {
-    "horse": "サンクサンス",
-    "player": "P04",
-    "title": "サンクサンスレース後短評 - netkeiba",
-    "desc": "サンクサンスレース後短評&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/10/19",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYTg4ZmZFckFKR1ZJMXJfS0FOZEZWUUhJTHBVN2NYTlNWWm93d3Q4WGtlc3BjQzlwaU9QOHdaMGFCM3lqeTdOUmNjMFp6SnhoWDVLV2ZaZFpuZ29OZFZfdXRFa1VOdVZENk9ZVFg1c2Z5S29yellQTXY2aUR1OUpPbkowRWRjcFJycEE?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba - netkeiba",
-    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
-    "source": "netkeiba",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HUm5Ic0JpMWhQbVFjSU1xc0Q5LUN1LU1nWHY2ZVRwS1FFRlNTY2kwem5YbkdhcUZ3WVdJX1o1UG9hT3VnTGFwWU5jMVpRTTF5cVBLdjJIdEJyemMzb2VFRmJGaXFmbTQ5TUtOcEY4ZkrSAXZBVV95cUxQRGJMTlRDVHhJdURzeXpsOUhZdGh4VmdybmtZdFlxOU9mZGpRMUtqUlhYczdOQUEzeDN2ZEticlM4S0RjN210Rlo4djlLM2E0U3JHU3EzU0RsU1BLS05WVHdncF83VFJmOW5iU0RRaDEza1ZtMVlB?oc=5"
-  },
-  {
     "horse": "ヤングリッチ",
     "player": "P02",
     "title": "フォーエバーヤングの半弟ヤングリッチは３着　坂井騎手「次につながる内容」／新馬戦 - 日刊スポーツ",
@@ -2311,6 +2365,15 @@
     "source": "競馬のおはなし",
     "date": "2026/10/18",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LblN6RUh2WE8zR3J6WmNWR0ZkbWxpbFZReGtzQUlGZUFOODZYRG8wYWhkUFVfck4xSEZqRFdUMkd3S20tb25n?oc=5"
+  },
+  {
+    "horse": "ヤングリッチ",
+    "player": "P02",
+    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba - netkeiba",
+    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ | 競馬ニュース - netkeiba&nbsp;&nbsp;netkeiba",
+    "source": "netkeiba",
+    "date": "2026/10/18",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HUm5Ic0JpMWhQbVFjSU1xc0Q5LUN1LU1nWHY2ZVRwS1FFRlNTY2kwem5YbkdhcUZ3WVdJX1o1UG9hT3VnTGFwWU5jMVpRTTF5cVBLdjJIdEJyemMzb2VFRmJGaXFmbTQ5TUtOcEY4ZkrSAXZBVV95cUxQRGJMTlRDVHhJdURzeXpsOUhZdGh4VmdybmtZdFlxOU9mZGpRMUtqUlhYczdOQUEzeDN2ZEticlM4S0RjN210Rlo4djlLM2E0U3JHU3EzU0RsU1BLS05WVHdncF83VFJmOW5iU0RRaDEza1ZtMVlB?oc=5"
   },
   {
     "horse": "ヤングリッチ",
@@ -2338,15 +2401,6 @@
     "source": "日刊スポーツ",
     "date": "2026/10/18",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmNZM2JQZGxFZ1dJaThTa01GazlobFJZNVJWN2VGT29Qc0w5aWxHdWZLaUtQMFI3U3dXblpRVUFKeHJDYklGNndDaE1YaHRubGZEaUdobWlFMVI0SlU0TnlURnljWmxLdWRmOFNESHVnLVBjRExwcWpJTk1mOHYzeXlrZGk0NzQ5Nm13?oc=5"
-  },
-  {
-    "horse": "ヤングリッチ",
-    "player": "P02",
-    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ - ライブドアニュース",
-    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ&nbsp;&nbsp;ライブドアニュース",
-    "source": "ライブドアニュース",
-    "date": "2026/10/18",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JOW9welRYbHRIQnZ2TjFidVFyWS1DelV2SVYyMTdVRUF5dnVoeFA3MWNPbmh3cHRrdmtwTkRYYzJqN3pobWQ3aDFtS19zWTBEYjRPQmhxZGk5Yml5a3Vn?oc=5"
   },
   {
     "horse": "ヤングリッチ",
@@ -2383,6 +2437,15 @@
     "source": "競馬チャンネル",
     "date": "2026/10/18",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lU2xNWkRYTmo2TmFRSV9sbmNVWVhmRWJteUdFcjlPczRObnhHUDJvUmk5TTJjOEJSYS1UMHFKZnpRYkZvTy12dWhJQQ?oc=5"
+  },
+  {
+    "horse": "ヤングリッチ",
+    "player": "P02",
+    "title": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ - ライブドアニュース",
+    "desc": "半兄はフォーエバーヤング セレクト3億円のヤングリッチが初陣だ&nbsp;&nbsp;ライブドアニュース",
+    "source": "ライブドアニュース",
+    "date": "2026/10/18",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JOW9welRYbHRIQnZ2TjFidVFyWS1DelV2SVYyMTdVRUF5dnVoeFA3MWNPbmh3cHRrdmtwTkRYYzJqN3pobWQ3aDFtS19zWTBEYjRPQmhxZGk5Yml5a3Vn?oc=5"
   },
   {
     "horse": "タクティシアン",
@@ -2675,11 +2738,11 @@
   {
     "horse": "エスクアドラ",
     "player": "P01",
-    "title": "福島新馬戦で勝利のレイデオロ産駒エスクアドラは東京の百日草特別へ向かう／有力馬情報 - ２歳馬特集 | 競馬写真ニュース - 日刊スポーツ",
-    "desc": "福島新馬戦で勝利のレイデオロ産駒エスクアドラは東京の百日草特別へ向かう／有力馬情報 - ２歳馬特集 | 競馬写真ニュース&nbsp;&nbsp;日刊スポーツ",
+    "title": "福島新馬戦で勝利のレイデオロ産駒エスクアドラは東京の百日草特別へ向かう／有力馬情報 - 日刊スポーツ",
+    "desc": "福島新馬戦で勝利のレイデオロ産駒エスクアドラは東京の百日草特別へ向かう／有力馬情報&nbsp;&nbsp;日刊スポーツ",
     "source": "日刊スポーツ",
     "date": "2026/10/10",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWtpeFgxZFRiZmxFQ05BYXN1MlpFRFNXSDh1aHVUekdlMVB1RERGcE9UZVdKejVVbGZvNE1mMHdaZGY4QXpUWm92b25obzZHM1RvUzg2T3lyVzV6cXZrdVFBLXJPU09LOGoxMF9MdVVHZnJqbllZVW5tS3JzUzMwYTFmYUYwRHBUSVZn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxTEw1aUlmdjZhZHJaNzVFNElvVmU1RmZLVm5vOG5nakJjcWQyYVE4d19LVnhCSDZLWlBmRndZR296eXJpWTg1N29HUkJOeXo1OFZDRjE2bWVDcjVzcUhvbkRpUXEzUkVCMlNCVDg3cUk2bzQtb1I1UmNVRGpSd9IBdEFVX3lxTE1YOWkzbDRMVkxaTmJXNDRBRzZ6U2NuRE12QTRTbENSek1mWDRDeE1TYjIteGJ4ZjF2RDBacUZUT0haVGRYdUdJUVVYS3UtZEh1OFZvdkI3NmRTWEFFejVRaHA4eVJZemNJbzc2MEU0d1FyQ0Z5?oc=5"
   },
   {
     "horse": "デミアン",
@@ -2779,15 +2842,6 @@
     "source": "東スポ競馬",
     "date": "2026/10/09",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10VXRqRE5fQnZrU2xIRTVRWWNkYzRBWW81YmNYdG11d29LZDBvOGtJSkQ1c0FoMmFSTlZVNlpTQkthV2Y4NDA3WWVUUTZVdw?oc=5"
-  },
-  {
-    "horse": "デミアン",
-    "player": "P02",
-    "title": "海保真人のこの馬◎：潜在能力高い外国産 デミアン （土曜競馬） - 毎日新聞",
-    "desc": "海保真人のこの馬◎：潜在能力高い外国産 デミアン （土曜競馬）&nbsp;&nbsp;毎日新聞",
-    "source": "毎日新聞",
-    "date": "2026/10/09",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BVGRza3ZoVUNpOUF6Rk95cXhINTQydWZYbE9aeEtwenBRN1dwdXlRbHpGazZNd2ZJUnZZeWhPNlBnQUhMcUZ5R3IwRHJvSVJlYXF3M1ZkWFo5MXZ2bTVlOU4xdThUNDFp?oc=5"
   },
   {
     "horse": "デミアン",

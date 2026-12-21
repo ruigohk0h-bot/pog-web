@@ -41,7 +41,7 @@
       },
       {
         "name": "ベルウッドワタル",
-        "active": true,
+        "active": false,
         "sire": "ルヴァンスレーヴ",
         "dam": "サンドクイーン"
       },
@@ -143,7 +143,7 @@
       },
       {
         "name": "レッジェランツァ",
-        "active": false,
+        "active": true,
         "sire": "シスキン",
         "dam": "エレヴァテッツァ"
       },
@@ -347,7 +347,7 @@
       },
       {
         "name": "ダノンブレイズ",
-        "active": true,
+        "active": false,
         "sire": "Violence",
         "dam": "ミスエンパイアメント"
       },
@@ -377,7 +377,7 @@
     "horses": [
       {
         "name": "ホウオウシュウ",
-        "active": true,
+        "active": false,
         "sire": "レイデオロ",
         "dam": "スペシャルグルーヴ"
       },
@@ -497,7 +497,7 @@
       },
       {
         "name": "ディルイーヤ",
-        "active": false,
+        "active": true,
         "sire": "マインドユアビスケッツ",
         "dam": "メメントモリ"
       },
