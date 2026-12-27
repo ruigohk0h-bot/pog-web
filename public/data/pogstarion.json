@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/27 14:32",
+  "updated": "2026/12/27 21:03",
   "source": "https://pogstarion.com/newresultlist.do?group_num=0601093409",
   "schedule_results": [
     {
@@ -70,5 +70,20 @@
       ]
     }
   ],
-  "special_regist": []
+  "special_regist": [
+    {
+      "日時": "01/04",
+      "競走": "中山10R",
+      "col2": "",
+      "レース名": "ジュニアカップ",
+      "距離": "芝1600",
+      "馬名": "トゥザファイナル",
+      "所有者": "ミリオン厩舎",
+      "_links": [
+        "http://umachu.com/r/27/06/060101_10.html/",
+        "umaracelist.do?group_num=0601093409&user_num=407309&kettonum=2024106404",
+        "userumalist.do?group_num=0601093409&user_num=407309"
+      ]
+    }
+  ]
 }
