@@ -17,7 +17,7 @@
     "horses": [
       {
         "name": "レッドマウロア",
-        "active": true,
+        "active": false,
         "sire": "クリソベリル",
         "dam": "レッドアネラ"
       },
@@ -107,7 +107,7 @@
     "horses": [
       {
         "name": "エピドゥブレ",
-        "active": true,
+        "active": false,
         "sire": "ゴールドドリーム",
         "dam": "クインアマランサス"
       },
@@ -509,8 +509,8 @@
       },
       {
         "name": null,
-        "active": false,
-        "sire": "母コンパルティシオン",
+        "active": true,
+        "sire": "ミッキーアイル",
         "dam": "コンパルティシオン"
       },
       {
@@ -569,7 +569,7 @@
       },
       {
         "name": "ゼットターム",
-        "active": false,
+        "active": true,
         "sire": "ニューイヤーズデイ",
         "dam": "ファシネートゼット"
       },
