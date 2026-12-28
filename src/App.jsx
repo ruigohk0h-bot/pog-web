@@ -135,7 +135,7 @@ const PLAYERS_2627 = [
   {
     id:"P05", name:"田崎厩舎", emoji:"⚡",
     horses:[
-      { no:1,  name:null,               dam:"コンパルティシオン" },
+      { no:1,  name:"レッドゲレーロ", sire:"ミッキーアイル", dam:"コンパルティシオン" },
       { no:2,  name:"ディーヴァレギオン", sire:"ナダル",               dam:"シャドウディーヴァ" },
       { no:3,  name:"ハイファイネスト", sire:"Gun", dam:"アーモニーズエンジェル" },
       { no:4,  name:"ヴィルダースヴィル", sire:"ドレフォン",           dam:"セラドン" },
